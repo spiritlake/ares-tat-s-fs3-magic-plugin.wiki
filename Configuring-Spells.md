@@ -4,42 +4,44 @@ Spells are built via configuration options in spell and FS3 config files.
 
 If you anticipate having more than about 50 spells, I highly suggest breaking your spells into separate config files. Mine are broken up by schools, but you could also do them by level or some other format that makes sense with your system. Each config file simply needs to have 'spells:' as the first line. 
 
-Any options that are 'false', '0', or that do not apply may simply be left out of the individual spell. **Leaving out a boolean or numberical option implies 'false' or '0'.**
-
 ## Basic information
 
 These options will be available in most spells.
+
+Any options that are 'false', '0', or that do not apply may simply be left out of the individual spell. **Leaving out a boolean or numberical option implies 'false' or '0'.**
 
 ### Required 
 
 | Key     | Value Type  | Description                                                                                                                                                       | Required? |
 |---------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
-| desc:   | text string | Spell description                                                                                                                                                 | Yes       |
-| effect  | text string | What the effect category is. Best to be consistent here - the spell   search draws from a list of all effects, so different spacing and   capitalization matters. | Yes       |
-| level:  | number      | Level of the spell. The range can be whatever you like, but be sure it   matches whatever is set up in spell_learn_helper.rb (def   self.spell_xp_needed).        | Yes       |
-| name:   | text string | Spell name.                                                                                                                                                       | Yes       |
-| school: | text string | School of magic. Consistency in spelling and capitalization matters   here.                                                                                       | Yes       |
+| **`desc:`**   | text string | Spell description                                                                                                                                                 | Yes       |
+| **`effect`**  | text string | What the effect category is. Best to be consistent here - the spell   search draws from a list of all effects, so different spacing and   capitalization matters. | Yes       |
+| **`level:`**  | number      | Level of the spell. The range can be whatever you like, but be sure it   matches whatever is set up in spell_learn_helper.rb (def   self.spell_xp_needed).        | Yes       |
+| **`name`:**   | text string | Spell name.                                                                                                                                                       | Yes       |
+| **`school:`** | text string | School of magic. Consistency in spelling and capitalization matters   here.                                                                                       | Yes       |
 
 ### Optional
 
 | Key            | Value Type  | Description                                                                                                                                                                                     |
 |----------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| area:          | text string | How much area does the spell affect? Informational only - no code   enforces this.                                                                                                              |
-| available:     | true/false  | If 'false', the spell will not appear in default searches and will be   labeled as not available to learn. Informational only - no code enforces this   and someone CAN start to learn it.      |
-| casting_time:  | text string | How long the spell takes to cast. Informational only - no code enforces   this.                                                                                                                 |
-| duration:      | text string | How long the spell lasts. Informational only - no code enforces this.   For spells that last a number of combat rounds, use 'rounds'. Duration is   generally a specific time, like 10 minutes. |
-| is_potion:     | true/false  | Can the spell be made into a potion?                                                                                                                                                            |
-| line_of_sight: | true/false  | Whether the spell requires line of sight on the target. Informational   only - no code enforces this.                                                                                           |
-| range:         | text string | The range of the spell. Can be anything. Informational only - no code   enforces this.                                                                                                          |
-| roll:          | true/false  | Is this a roll-only spell, ie, one with no coded effects? These are   things that rely on GMs or poses, such as creating fire or controlling wind.                                              |
-| target_num:    | number      | Number of targets the spell can affect. If it can only affect the   caster, leave this option out.                                                                                              |
-| desc:          | text string | Spell description                                                                                                                                                                               |
-| effect         | text string | What the effect category is. Best to be consistent here - the spell   search draws from a list of all effects, so different spacing and   capitalization matters.                               |
+| **`area:`**          | text string | How much area does the spell affect? Informational only - no code   enforces this.                                                                                                              |
+| **`available:`**     | true/false  | If 'false', the spell will not appear in default searches and will be   labeled as not available to learn. Informational only - no code enforces this   and someone CAN start to learn it.      |
+| **`casting_time:`**  | text string | How long the spell takes to cast. Informational only - no code enforces   this.                                                                                                                 |
+| **`duration:`**      | text string | How long the spell lasts. Informational only - no code enforces this.   For spells that last a number of combat rounds, use 'rounds'. Duration is   generally a specific time, like 10 minutes. |
+| **`is_potion:`**     | true/false  | Can the spell be made into a potion?                                                                                                                                                            |
+| **`line_of_sight:`** | true/false  | Whether the spell requires line of sight on the target. Informational   only - no code enforces this.                                                                                           |
+| **`range:`**         | text string | The range of the spell. Can be anything. Informational only - no code   enforces this.                                                                                                          |
+| **`roll:`**          | true/false  | Is this a roll-only spell, ie, one with no coded effects? These are   things that rely on GMs or poses, such as creating fire or controlling wind.                                              |
+| **`target_num:`**    | number      | Number of targets the spell can affect. If it can only affect the   caster, leave this option out.                                                                                              |
+| **`desc:` **         | text string | Spell description                                                                                                                                                                               |
+| **`effect` **        | text string | What the effect category is. Best to be consistent here - the spell   search draws from a list of all effects, so different spacing and   capitalization matters.                               |
 
 
 
 
 ## FS3 Combat Spells
+
+Any options that are 'false', '0', or that do not apply may simply be left out of the individual spell. **Leaving out a boolean or numberical option implies 'false' or '0'.**
 
 ### Attacks 
 
