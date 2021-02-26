@@ -99,7 +99,7 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 
 | Key              | Value Type | Description                                                      |
 |------------------|------------|------------------------------------------------------------------|
-| **`damage_type:`** | text string | What type of damage does the spell use. Consistency is important. This is how [[shields]] know what spells they affect.         |
+| **`damage_type:`** | text string | What type of damage does the spell use. Consistency is important. Despite its name, this does not have to imply actual physical damage, but is instead about what type of magic [[shields]] block.        |
 | **`is_shield:`** | true/false | Is the spell a [shield](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/Shields)? |
 | **`rounds:`**    | number     | How many [[rounds]] is the spell in effect?                         |
 
