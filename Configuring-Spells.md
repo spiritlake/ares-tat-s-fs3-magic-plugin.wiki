@@ -1,6 +1,6 @@
 Spells are built via configuration options in spell and FS3 config files. 
 
-##Setting Up Spell Configuration Files
+## Setting Up Spell Configuration Files
 
 If you anticipate having more than about 50 spells, I highly suggest breaking your spells into separate config files. Mine are broken up by schools, but you could also do them by level or some other format that makes sense with your system. Each config file simply needs to have 'spells:' as the first line. 
 
