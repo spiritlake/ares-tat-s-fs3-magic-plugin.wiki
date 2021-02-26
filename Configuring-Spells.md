@@ -61,7 +61,7 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 
 | Key            | Value Type | Description                                                    |
 |----------------|------------|----------------------------------------------------------------|
-| **`is_stun:`** | true/false | Is the spell a [[stun|stuns]]? Spells can ONLY stun OR attack, not both. |
+| **`is_stun:`** | true/false | Is the spell a [stun](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/Stuns)? Spells can ONLY stun OR attack, not both. |
 | **`rounds:`**  | number     | How many [[rounds]] is the spell in effect?    |
 
 ### Armor
@@ -100,7 +100,7 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 | Key              | Value Type | Description                                                      |
 |------------------|------------|------------------------------------------------------------------|
 | **`damage_type:`** | text string | What type of damage does the spell use. Consistency is important. This is how [[shields]] know what spells they affect.         |
-| **`is_shield:`** | true/false | Is the spell a [[shields|shield]]? |
+| **`is_shield:`** | true/false | Is the spell a [shield](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/Shields)? |
 | **`rounds:`**    | number     | How many [[rounds]] is the spell in effect?                         |
 
 ### Stances
