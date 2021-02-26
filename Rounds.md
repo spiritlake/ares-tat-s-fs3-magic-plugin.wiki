@@ -11,9 +11,9 @@ Configuring a spell to last 2 rounds is, in practice, 2-3 rounds depending on [i
 Not every spell effect is coding to last for a certain number of rounds. The spell effects that will count rounds and then auto-expire are: 
 
 * Combat mods (attack_mod, defense_mod, init_mod, lethal_mod, spell_mod)
-* Stances
+* [[Stances]]
 * [[Shields]]
-* Stuns
+* [[Stuns]]
 
 If you'd like to add other possibilities to this list, you'll need to 
 
