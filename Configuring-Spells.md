@@ -62,13 +62,13 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 | Key            | Value Type | Description                                                    |
 |----------------|------------|----------------------------------------------------------------|
 | **`is_stun:`** | true/false | Is the spell a [[stun|stuns]]? Spells can ONLY stun OR attack, not both. |
-| **`rounds:`**  | number     | How many rounds is the spell in effect? See [[details on rounds|rounds]] for more info.   |
+| **`rounds:`**  | number     | How many [[rounds]] is the spell in effect?    |
 
 ### Armor
 
 | Key           | Value Type  | Description                                                                                   |
 |---------------|-------------|-----------------------------------------------------------------------------------------------|
-| **`armor:`**  | text string | If the spell requires a armor, what is the armor? Requires a   matching FS3 armor configured. |
+| **`armor:`**  | text string | If the spell requires a armor, what is the armor? Requires a matching FS3 armor configured. |
 
 ### Weapons
 
@@ -85,7 +85,7 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 | **`defense_mod:`** | number     | Mod to defense in combat.                |
 | **`init_mod:`**    | number     | Mod to initiative in combat.             |
 | **`spell_mod:`**   | number     | Mod to spell casting in combat.          |
-| **`rounds:`**      | number     | How many rounds is the spell in effect? See [[details on rounds|rounds]] for more info.  |
+| **`rounds:`**      | number     | How many [[rounds]] is the spell in effect?  |
 
 ### Healing, Reviving, and Resurrecting
 
@@ -100,13 +100,13 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 | Key              | Value Type | Description                                                      |
 |------------------|------------|------------------------------------------------------------------|
 | **`damage_type:`** | text string | What type of damage does the spell use. Consistency is important. This is how [[shields]] know what spells they affect.         |
-| **`is_shield:`** | true/false | Is the spell a shield? See the section on [[shields]] for more info. |
-| **`rounds:`**    | number     | How many rounds is the spell in effect?  See [[details on rounds|rounds]] for more info.                         |
+| **`is_shield:`** | true/false | Is the spell a [[shield]]? |
+| **`rounds:`**    | number     | How many [[rounds]] is the spell in effect?                         |
 
 ### Stances
 
 | Key           | Value Type  | Description                                                                                                                                                                    |
 |---------------|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **`stance:`** | text string | Changes the [[stance|stances]] of the target. Must match an [FS3 stance](https://aresmush.com/fs3/fs3-3/combat.html#stance). You can read about configuring those   [here](https://aresmush.com/tutorials/config/fs3combat_misc.html#stances). |
+| **`stance:`** | text string | Changes the [[stance | stances]] of the target. Must match an [FS3 stance](https://aresmush.com/fs3/fs3-3/combat.html#stance). You can read about configuring those   [here](https://aresmush.com/tutorials/config/fs3combat_misc.html#stances). |
 
 
