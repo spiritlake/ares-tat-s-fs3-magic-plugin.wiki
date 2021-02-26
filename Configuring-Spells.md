@@ -2,15 +2,17 @@ Spells are built via configuration options in spell and FS3 config files.
 
 ## Setting Up Spell Configuration Files
 
-If you anticipate having more than about 50 spells, I highly suggest breaking your spells into separate config files. Mine are broken up by schools, but you could also do them by level or some other format that makes sense with your system. Each config file simply needs to have 'spells:' as the first line. 
+If you anticipate having more than about 50 spells, I highly suggest breaking your spells into separate config files. Mine are broken up by schools, but you could also do them by level or some other format that makes sense with your system. What spell is in what file makes no difference - it's purely for your own organizational sanity.
+
+Each config file simply needs to have 'spells:' as the first line. 
+
+The spell's name is the primary value, and **it MUST be in ruby titlecase**. IE: `Breath Of Healing` instead of `Breath of Healing`.
 
 ## Basic information
 
 These options will be available in most spells.
 
 Any options that are 'false', '0', or that do not apply may simply be left out of the individual spell. **Leaving out a boolean or numberical option implies 'false' or '0'.**
-
-The spell's name is the primary value, and it MUST be in ruby titlecase. IE: `Breath Of Healing` instead of `Breath of Healing`.
 
 ### Required 
 
