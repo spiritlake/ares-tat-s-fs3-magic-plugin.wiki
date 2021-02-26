@@ -12,13 +12,13 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 
 ### Required 
 
-| Key     | Value Type  | Description                                                                                                                                                       | Required? |
-|---------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
-| **`desc:`**   | text string | Spell description                                                                                                                                                 | Yes       |
-| **`effect`**  | text string | What the effect category is. Best to be consistent here - the spell   search draws from a list of all effects, so different spacing and   capitalization matters. | Yes       |
-| **`level:`**  | number      | Level of the spell. The range can be whatever you like, but be sure it   matches whatever is set up in spell_learn_helper.rb (def   self.spell_xp_needed).        | Yes       |
-| **`name`:**   | text string | Spell name.                                                                                                                                                       | Yes       |
-| **`school:`** | text string | School of magic. Consistency in spelling and capitalization matters   here.                                                                                       | Yes       |
+| Key           | Value Type  | Description                                                                                                                                                       |
+|---------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **`desc:`**   | text string | Spell description                                                                                                                                                 |
+| **`effect`**  | text string | What the effect category is. Best to be consistent here - the spell   search draws from a list of all effects, so different spacing and   capitalization matters. |
+| **`level:`**  | number      | Level of the spell. The range can be whatever you like, but be sure it   matches whatever is set up in spell_learn_helper.rb (def   self.spell_xp_needed).        |
+| **`name`:**   | text string | Spell name.                                                                                                                                                       |
+| **`school:`** | text string | School of magic. Consistency in spelling and capitalization matters   here.                                                                                       |
 
 ### Optional
 
@@ -33,8 +33,8 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 | **`range:`**         | text string | The range of the spell. Can be anything. Informational only - no code   enforces this.                                                                                                          |
 | **`roll:`**          | true/false  | Is this a roll-only spell, ie, one with no coded effects? These are   things that rely on GMs or poses, such as creating fire or controlling wind.                                              |
 | **`target_num:`**    | number      | Number of targets the spell can affect. If it can only affect the   caster, leave this option out.                                                                                              |
-| **`desc:` **         | text string | Spell description                                                                                                                                                                               |
-| **`effect` **        | text string | What the effect category is. Best to be consistent here - the spell   search draws from a list of all effects, so different spacing and   capitalization matters.                               |
+| **`desc:`**         | text string | Spell description                                                                                                                                                                               |
+| **`effect`**        | text string | What the effect category is. Best to be consistent here - the spell   search draws from a list of all effects, so different spacing and   capitalization matters.                               |
 
 
 
