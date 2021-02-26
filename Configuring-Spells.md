@@ -31,7 +31,7 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 | **`area:`**          | text string | How much area does the spell affect? Informational only - no code   enforces this.                                                                                                              |
 | **`available:`**     | true/false  | If 'false', the spell will not appear in default searches and will be   labeled as not available to learn. Informational only - no code enforces this   and someone CAN start to learn it.      |
 | **`casting_time:`**  | text string | How long the spell takes to cast. Informational only - no code enforces   this.                                                                                                                 |
-| **`duration:`**      | text string | How long the spell lasts. Informational only - no code enforces this.   For spells that last a number of combat rounds, use 'rounds'. Duration is   generally a specific time, like 10 minutes. |
+| **`duration:`**      | text string | How long the spell lasts. Informational only - no code enforces this.   For spells that last a number of combat rounds, use '[[rounds]]'. Duration is generally a specific time, like 10 minutes. |
 | **`is_potion:`**     | true/false  | Can the spell be made into a potion?                                                                                                                                                            |
 | **`line_of_sight:`** | true/false  | Whether the spell requires line of sight on the target. Informational   only - no code enforces this.                                                                                           |
 | **`range:`**         | text string | The range of the spell. Can be anything. Informational only - no code   enforces this.                                                                                                          |
@@ -61,7 +61,7 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 | Key            | Value Type | Description                                                    |
 |----------------|------------|----------------------------------------------------------------|
 | **`is_stun:`** | true/false | Is the spell a stun? Spells can ONLY stun OR attack, not both. |
-| **`rounds:`**  | number     | How many rounds is the spell in effect?                        |
+| **`rounds:`**  | number     | How many rounds is the spell in effect? See [[details on rounds|rounds]] for more info.   |
 
 ### Armor
 
@@ -84,7 +84,7 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 | **`defense_mod:`** | number     | Mod to defense in combat.                |
 | **`init_mod:`**    | number     | Mod to initiative in combat.             |
 | **`spell_mod:`**   | number     | Mod to spell casting in combat.          |
-| **`rounds:`**      | number     | How many rounds is the spell in effect?  |
+| **`rounds:`**      | number     | How many rounds is the spell in effect? See [[details on rounds|rounds]] for more info.  |
 
 ### Healing, Reviving, and Resurrecting
 
@@ -98,8 +98,8 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 
 | Key              | Value Type | Description                                                      |
 |------------------|------------|------------------------------------------------------------------|
-| **`is_shield:`** | true/false | Is the spell a shield? See the section on shields for more info. |
-| **`rounds:`**    | number     | How many rounds is the spell in effect?                          |
+| **`is_shield:`** | true/false | Is the spell a shield? See the section on [[shields]] for more info. |
+| **`rounds:`**    | number     | How many rounds is the spell in effect?  See [[details on rounds|rounds]] for more info.                         |
 
 ### Stances
 
