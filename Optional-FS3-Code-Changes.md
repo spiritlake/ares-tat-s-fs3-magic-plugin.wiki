@@ -72,3 +72,29 @@ with
 >            weapon_specials: AresMUSH::Magic.mundane_weapon_specials.keys.sort,
 >            armor_specials:  AresMUSH::FS3Combat.armor_specials.keys.sort,
 >            armor: AresMUSH::Magic.mundane_armors.keys.sort,
+
+## Warn When Equipping Magical Gear
+
+Allows combat to emit a warning when someone equips magical gear without casting a spell.
+
+In **plugins\fs3combat\commands\gear\combat_armor_cmd.rb** add the following directly after handle:
+
+
+>Magic.warn_if_magic_gear(self.armor)
+
+
+In **plugins\fs3combat\commands\gear\combat_weapon_cmd.rb** add the following directly after handle:
+
+>Magic.warn_if_magic_gear(self.weapon)
+
+
+## Remember Magical Weapon Specials
+Casting spells means frequent swapping of weapons, often from something mundane, like a gun or a sword, to something magical, like a fireball, and then back. 
+
+This code allows the system to 'remember' the weapon specials that have been equipped on a weapon so that it is maintained when the character swaps back to it.
+
+In **plugins\fs3combat\helpers\gear_helper.rb**, in `def self.set_weapon`, insert
+
+>!specials ? specials = Magic.set_magic_weapon_specials(enactor, combatant, weapon) : specials = Magic.set_magic_weapon_specials(enactor, combatant, weapon).concat(specials)
+
+directly BEFORE `combatant.update(weapon_name: weapon)`
