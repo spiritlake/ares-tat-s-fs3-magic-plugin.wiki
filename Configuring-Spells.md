@@ -1,12 +1,12 @@
-Spells are built via configuration options in spell and FS3 config files. 
+Spells are built via configuration options in spell and FS3 config files. Examples may be seen in spells.yml and spells-more.yml. These are provided as EXAMPLES ONLY and should not be used in your game, with the exception of the spells listed in [[shields]].
 
 ## Setting Up Spell Configuration Files
 
-If you anticipate having more than about 50 spells, I highly suggest breaking your spells into separate config files. Mine are broken up by schools, but you could also do them by level or some other format that makes sense with your system. What spell is in what file makes no difference - it's purely for your own organizational sanity.
+If you anticipate having more than about 50 spells, I highly suggest breaking your spells into separate config files. Mine are broken up by schools, but you could also do them by level, effect, or some other format that makes sense with your system. What spell is in what file makes no difference - it's purely for your own organizational sanity.
 
-Each config file simply needs to have 'spells:' as the first line. 
+Each config file simply needs to have 'spells:' as the first line. See spells.yml and spells-more.yml as examples.
 
-The spell's name is the primary value, and **it MUST be in ruby titlecase**. IE: `Breath Of Healing` instead of `Breath of Healing`.
+The spell's name is the primary value, and **it MUST be in Ruby titlecase**. IE: `Breath Of Healing` instead of `Breath of Healing`.
 
 ## Basic information
 
@@ -47,6 +47,8 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 
 Any options that are 'false', '0', or that do not apply may simply be left out of the individual spell. **Leaving out a boolean or numberical option implies 'false' or '0'.**
 
+See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armor, and specials for spells.
+
 ### Attacks 
 
 | Key                     | Value Type  | Description                                                                                                                                   |
@@ -68,14 +70,14 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 
 | Key           | Value Type  | Description                                                                                   |
 |---------------|-------------|-----------------------------------------------------------------------------------------------|
-| **`armor:`**  | text string | If the spell requires a armor, what is the armor? Requires a matching FS3 armor configured. |
+| **`armor:`**  | text string | If the spell requires a armor, what is the armor? Requires a matching [FS3 armor](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/FS3_Special_Configuration) configured. |
 
 ### Weapons
 
 | Key                    | Value Type  | Description                                                                                                       |
 |------------------------|-------------|-------------------------------------------------------------------------------------------------------------------|
-| **`weapon:`**          | text string | If the spell requires a weapon, what is the weapon? Requires a matching   FS3 weapon configured.                  |
-| **`weapon_specials:`** | text string | If the spell requires a weapon_special, what is the special? Requires a   matching FS3 weapon_special configured. |
+| **`weapon:`**          | text string | If the spell requires a weapon, what is the weapon? Requires a matching [FS3 weapon](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/FS3_Special_Configuration) configured.                  |
+| **`weapon_specials:`** | text string | If the spell requires a weapon_special, what is the special? Requires a matching [FS3 weapon_special](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/FS3_Special_Configuration) configured. |
 
 ### Combat Mods
 
