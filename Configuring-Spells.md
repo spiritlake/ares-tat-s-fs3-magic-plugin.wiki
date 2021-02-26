@@ -107,6 +107,6 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 
 | Key           | Value Type  | Description                                                                                                                                                                    |
 |---------------|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **`stance:`** | text string | Changes the [[stances|stance]] of the target. Must match an [FS3 stance](https://aresmush.com/fs3/fs3-3/combat.html#stance). You can read about configuring those   [here](https://aresmush.com/tutorials/config/fs3combat_misc.html#stances). |
+| **`stance:`** | text string | Changes the [stance](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/Stances) of the target. Must match an [FS3 stance](https://aresmush.com/fs3/fs3-3/combat.html#stance). You can read about configuring those   [here](https://aresmush.com/tutorials/config/fs3combat_misc.html#stances). |
 
 
