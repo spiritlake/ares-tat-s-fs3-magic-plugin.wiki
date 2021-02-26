@@ -1,4 +1,4 @@
-There are some special considerations for configuring FS3 for use with magic, as well as some [optional changes](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/Optional FS3 Code Changes) you may wish to make in the FS3 code. 
+There are some special considerations for configuring FS3 for use with magic, as well as some [optional changes](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/Optional-FS3-Code-Changes) you may wish to make in the FS3 code. 
 
 ## Weapons
 
