@@ -53,6 +53,7 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 |-------------------------|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
 | **`damage_desc:`**      | text string | For spells which inflict straight damage, what should the description of   the damage be?                                                     |
 | **`damage_inflicted:`** | text string | For spells which inflict straight damage, what is the severity   of damage inflicted. Should match FS3 standards.                             |
+| **`damage_type:`** | text string | What type of damage does the spell use. Consistency is important. This is how [[shields]] know what spells they affect.         |
 | **`fs3_attack:`**       | true/false  | Does the spell trigger an attack (including suppressing) when   cast. These spells change weapons and attack with them in a single   action.  |
 | **`weapon:`**           | text string | If the spell requires a weapon, what is the weapon? Requires a matching   FS3 weapon configured.                                              |
 
@@ -60,7 +61,7 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 
 | Key            | Value Type | Description                                                    |
 |----------------|------------|----------------------------------------------------------------|
-| **`is_stun:`** | true/false | Is the spell a stun? Spells can ONLY stun OR attack, not both. |
+| **`is_stun:`** | true/false | Is the spell a [[stun|stuns]]? Spells can ONLY stun OR attack, not both. |
 | **`rounds:`**  | number     | How many rounds is the spell in effect? See [[details on rounds|rounds]] for more info.   |
 
 ### Armor
@@ -98,6 +99,7 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 
 | Key              | Value Type | Description                                                      |
 |------------------|------------|------------------------------------------------------------------|
+| **`damage_type:`** | text string | What type of damage does the spell use. Consistency is important. This is how [[shields]] know what spells they affect.         |
 | **`is_shield:`** | true/false | Is the spell a shield? See the section on [[shields]] for more info. |
 | **`rounds:`**    | number     | How many rounds is the spell in effect?  See [[details on rounds|rounds]] for more info.                         |
 
@@ -105,6 +107,6 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 
 | Key           | Value Type  | Description                                                                                                                                                                    |
 |---------------|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **`stance:`** | text string | Changes the stance of the target. Must match an FS3 stance.You can read   about configuring those   [here](https://aresmush.com/tutorials/config/fs3combat_misc.html#stances). |
+| **`stance:`** | text string | Changes the [[stance|stances]] of the target. Must match an [FS3 stance](https://aresmush.com/fs3/fs3-3/combat.html#stance). You can read about configuring those   [here](https://aresmush.com/tutorials/config/fs3combat_misc.html#stances). |
 
 
