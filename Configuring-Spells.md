@@ -10,14 +10,16 @@ These options will be available in most spells.
 
 Any options that are 'false', '0', or that do not apply may simply be left out of the individual spell. **Leaving out a boolean or numberical option implies 'false' or '0'.**
 
+The spell's name is the primary value, and it MUST be in ruby titlecase. IE: `Breath Of Healing` instead of `Breath of Healing`.
+
 ### Required 
 
 | Key           | Value Type  | Description                                                                                                                                                       |
 |---------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **`desc:`**   | text string | Spell description                                                                                                                                                 |
+| **`desc:`**   | text string | Spell description. It's a good idea to enclose these in double quotes `"Desc"` to prevent any weirdness with the use of apostrophes in descriptions. Line breaks can be created with `\n`                                                                                                                                                 |
 | **`effect`**  | text string | What the effect category is. Best to be consistent here - the spell   search draws from a list of all effects, so different spacing and   capitalization matters. |
 | **`level:`**  | number      | Level of the spell. The range can be whatever you like, but be sure it   matches whatever is set up in spell_learn_helper.rb (def   self.spell_xp_needed).        |
-| **`name`:**   | text string | Spell name.                                                                                                                                                       |
+| **`name`:**   | text string | Spell name. This is display only and does NOT need to be in ruby-version titlecase.                                                                                                                                                      |
 | **`school:`** | text string | School of magic. Consistency in spelling and capitalization matters   here.                                                                                       |
 
 ### Optional
