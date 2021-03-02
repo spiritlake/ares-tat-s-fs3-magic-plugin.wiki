@@ -1,6 +1,9 @@
 # Spell Lists
+Shows a list of spells and the complete spell cards for spells a character knows on their profile page.
 
-If you'd like spell lists and cards to show on the web profile page, in **plugins\profile\web\character_request_handler.rb** directly before
+## AresMush
+
+In **plugins\profile\web\character_request_handler.rb** directly before
 
 >         {
 >         id: char.id,
@@ -23,8 +26,9 @@ with
 >          major_school: char.group("Major School"),
 >          minor_school: char.group("Minor School")
 
+## Web Portal
 
-**On the web portal**, in **app\templates\components\profile-custom.hbs** add:
+In **app\templates\components\profile-custom.hbs** add:
 
 >{{#if char.spells}}<br>
 >\<div id="systemspells" class="tab-pane fade"><br>
@@ -37,3 +41,15 @@ with
 >  \<CharSpellCards @char={{char}} /><br>
 >\</div><br>
 >{{/if}}
+
+AND in **app\templates\components\profile-custom-tabs.hbs** add: 
+
+>{{#if char.spells}}<br>
+>    \<li>\<a data-toggle="tab" href="#systemspells">Spells\</a>\</li><br>
+>{{/if}}
+
+>{{#if char.spells}}<br>
+    \<li>\<a data-toggle="tab" href="#systemspellcards">Spells Cards\</a>\</li><br>
+>{{/if}}
+
+
