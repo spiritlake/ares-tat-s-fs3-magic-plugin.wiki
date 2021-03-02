@@ -1,3 +1,5 @@
+# Spell Lists
+
 If you'd like spell lists and cards to show on the web profile page, in **plugins\profile\web\character_request_handler.rb** directly before
 
 >         {
