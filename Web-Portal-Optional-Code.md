@@ -21,7 +21,7 @@ with
 >          minor_spells: Magic.minor_school_spells(char, spells),
 >          other_spells: Magic.other_spells(char, spells),
 >          major_school: char.group("Major School"),
->          minor_school: char.group("Minor School"),
+>          minor_school: char.group("Minor School")
 
 
 **On the web portal**, in **app\templates\components\profile-custom.hbs** add:
