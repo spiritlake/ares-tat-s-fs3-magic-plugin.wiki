@@ -95,6 +95,7 @@ This code allows the system to 'remember' the weapon specials that have been equ
 
 In **plugins\fs3combat\helpers\gear_helper.rb**, in `def self.set_weapon`, insert
 
->!specials ? specials = Magic.set_magic_weapon_specials(enactor, combatant, weapon) : specials = Magic.set_magic_weapon_specials(enactor, combatant, weapon).concat(specials)
+>magic_specials = Magic.set_magic_weapon_specials(enactor, combatant, weapon)<br>
+>      magic_specials != nil ? specials = specials.concat([magic_specials]) : specials = specials
 
 directly BEFORE `combatant.update(weapon_name: weapon)`
