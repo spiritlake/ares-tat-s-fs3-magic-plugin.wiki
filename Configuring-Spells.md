@@ -95,7 +95,8 @@ See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armo
 |---------------------|------------|---------------------------------------------------------------------------------------------------------------------------------------|
 | **`heal_points:`**  | number     | How many points of healing does the spell do? Be sure to read the section   on how magical healing works when choosing these.         |
 | **`is_res:`**       | true/false | Does the spell return a dead character to life? Does not heal (unless heal points are also configured). See the section on death for more info.                                             |
-| **`is_revive:`**    | true/false | Does the spell revive a knocked out character and return them to the   fight? Does not heal (unless heal points are also configured).  |
+| **`is_revive:`**    | true/false | Does the spell revive a knocked out character and return them to the fight? Does not heal (unless heal points are also configured).  |
+| **`auto_revive:`**    | true/false | Does the spell automatically revive a knocked out character and return them to the fight? Sets their action (bypassing the 'you cannot act while KO'd' warning), auto-succeeds the cast, and heals all unhealed damage.  |
 
 ### Shields
 
