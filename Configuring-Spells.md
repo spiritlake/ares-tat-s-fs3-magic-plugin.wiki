@@ -55,7 +55,7 @@ See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armo
 |-------------------------|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
 | **`damage_desc:`**      | text string | For spells which inflict straight damage, what should the description of   the damage be?                                                     |
 | **`damage_inflicted:`** | text string | For spells which inflict straight damage, what is the severity   of damage inflicted. Should match FS3 standards.                             |
-| **`damage_type:`** | text string | What type of damage does the spell use. Consistency is important. This is how [[shields]] know what spells they affect.         |
+| **`damage_type:`** | text string | What type of damage does the spell inflict. Consistency is important. This is how [[shields]] know what spells they affect. Spells with no 'damage_type' configured inflict the (configurable) default damage type. For spells which should bypass shields all together (for example, a spell that draws the air from your lungs), use 'Bypass.'         |
 | **`fs3_attack:`**       | true/false  | Does the spell trigger an attack (including suppressing) when   cast. These spells change weapons and attack with them in a single   action.  |
 | **`weapon:`**           | text string | If the spell requires a weapon, what is the weapon? Requires a matching   FS3 weapon configured.                                              |
 
@@ -102,9 +102,10 @@ See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armo
 
 | Key              | Value Type | Description                                                      |
 |------------------|------------|------------------------------------------------------------------|
-| **`damage_type:`** | text string | What type of damage does the spell use. Consistency is important. Despite its name, this does not have to imply actual physical damage, but is instead about what type of magic [[shields]] block.        |
+| **`damage_type:`** | text string | What type of damage does the spell inflict. Consistency is important. Despite its name, this does not have to imply actual physical damage, but is instead about what type of magic [[shields]] block. Spells with no 'damage_type' configured inflict the (configurable) default damage type. For spells which should bypass shields all together (for example, a spell that draws the air from your lungs), use 'Bypass.'        |
 | **`is_shield:`** | true/false | Is the spell a [shield](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/Shields)? |
 | **`rounds:`**    | number     | How many [[rounds]] is the spell in effect?                         |
+| **`shields_against`** | text string | What type of damage does a shield protect against? Use a specific damage type to affect only one, or 'All' to affect all damage types. Spells with no 'damage_type' configured inflict the (configurable) default damage type. Spells which should bypass a shield check should have a 'damage_type' of Bypass.
 
 ### Stances
 
