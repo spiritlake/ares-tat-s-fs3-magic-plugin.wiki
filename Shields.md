@@ -1,12 +1,12 @@
-Shields offer protection against spells which do a certain damage type, either stopping the spell entirely or reducing the damage.. 
+Shields offer protection against spells which do a certain damage type, either stopping the spell entirely or reducing the damage.
 
-Shield spells set a shield on the target that is equal to the caster's roll - which means that a caster with more dice will usually cast stronger shields. 
+Shield spells set a shield on the target that is equal to the shield caster's roll - which means that a caster with more dice will usually cast stronger shields. 
 
-Shields have a chance to stop certain spells entirely by checking the enemy caster's roll against the strength of the shield. A roll less than or equal to the shield's strength is blocked entirely.  If an opposing spell of the correct type makes it through the shield, Endure Fire and Endure Cold will reduce the damage by `-20 - (shield_strength*5)` (out of 100). So a shield of strength 3 will reduce the damage by -35, and a shield of strength 5 will reduce it by -45.
+Shields have a chance to stop certain spells entirely by checking the caster's roll against the strength of the shield. A roll less than or equal to the shield's strength is blocked entirely.  If an opposing spell of the correct type makes it through the shield, Endure Fire and Endure Cold will reduce the damage by `-20 - (shield_strength*5)` (out of 100). So a shield of strength 3 will reduce the damage by -35, and a shield of strength 5 will reduce it by -45.
 
 Shields block friendly casting, but do NOT block casting on yourself. 
 
-These spells can be cast both in and out of combat, and a shield will carry over into combat (though not vice versa). Both caster and target must be either in or out of combat, though - you can't have one in and one out.
+These spells can be cast both in and out of combat, and a shield will carry over into combat (though not vice versa). Both caster and target must be either in or out of combat - you can't have one in and one out.
 
 
 ## Configuring Shields & Damage Types
