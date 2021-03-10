@@ -1,4 +1,4 @@
-Shields offer protection against spells which do a certain damage type. 
+Shields offer protection against spells which do a certain damage type, either stopping the spell entirely or reducing the damage.. 
 
 Shield spells set a shield on the target that is equal to the caster's roll - which means that a caster with more dice will usually cast stronger shields. 
 
@@ -38,7 +38,5 @@ When looking for the damage type a spell inflicts, it checks in this order:
 1) damage_type set on the spell
 2) magic_damage_type set on the weapon
 3) default_damage_type
-
-The second option is primarily for spells which may use shrapnel.
 
 
