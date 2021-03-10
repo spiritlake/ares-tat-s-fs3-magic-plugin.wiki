@@ -19,15 +19,7 @@ In **magic.yml**:
 | **`default_damage_type:`** | text string | Spells without a specified damage type default to this. This MUST have a value.  |
 | **`type_does_damage:`** | true/false | Controls whether a failed shield returns a 'the damage is reduced' message. Some spell/shield combinations may not have physical damage component, such a spell which can read minds.   |
 
-When looking for the damage type a spell inflicts, it checks in this order: 
-
-1) damage_type set on the spell
-2) magic_damage_type set on the weapon
-3) default_damage_type
-
-The second option is primarly for spells which may use shrapnel.
-
-In spell configuration: 
+In **spell configuration**: 
 
 | Key           | Value Type  | Description                                                                                                                                                       |
 |---------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -35,11 +27,18 @@ In spell configuration:
 | **`shields_against:`** | text string | The type of damage a spell protects against. Should be a single damage type or 'All' to protect against all damage types (exceptions can be configured in magic.yml).   |
 | **`damage_type:`** | text string | What type of damage does the spell inflict. Spells with no 'damage_type' configured inflict the default damage type. For spells which should bypass shields all together (for example, a spell that draws the air from your lungs), use 'Bypass.'   |
 
-In FS3 weapon configuration: 
+In **FS3 weapon configuration**: 
 
 | Key           | Value Type  | Description                                                                                                                                                       |
 |---------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **`magic_damage_type:`** | text string | What type of damage does the weapon inflict. There is NO NEED to duplicate damage types for weapons called by spells that already have a damage_type. This is primarily used for weapons not directly called by spells, such as shrapnel. It could also be used for magical weapons that inflict a specific type of damage. Weapons with no 'damage_type' configured inflict the default damage_type. For weapons which should bypass shields all together, use 'Bypass.'   |
 
+When looking for the damage type a spell inflicts, it checks in this order: 
+
+1) damage_type set on the spell
+2) magic_damage_type set on the weapon
+3) default_damage_type
+
+The second option is primarily for spells which may use shrapnel.
 
 
