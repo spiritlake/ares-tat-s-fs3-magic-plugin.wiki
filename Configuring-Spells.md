@@ -57,7 +57,7 @@ See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armo
 | **`damage_inflicted:`** | text string | For spells which inflict straight damage, what is the severity   of damage inflicted. Should match FS3 standards.                             |
 | **`damage_type:`** | text string | What type of damage does the spell inflict. Consistency is important. This is how [[shields]] know what spells they affect. Spells with no 'damage_type' configured inflict the (configurable) default damage type. For spells which should bypass shields all together (for example, a spell that draws the air from your lungs), use 'Bypass.'         |
 | **`fs3_attack:`**       | true/false  | Does the spell trigger an attack (including suppressing) when   cast. These spells change weapons and attack with them in a single   action.  |
-| **`weapon:`**           | text string | If the spell requires a weapon, what is the weapon? Requires a matching   FS3 weapon configured.                                              |
+| **`weapon:`**           | text string | If the spell requires a weapon, what is the weapon? Requires a matching FS3 weapon configured. Weapon names should use the spell name, because some code uses the weapon name to determine the spell cast.                                          |
 
 ### Stuns
 
