@@ -33,12 +33,17 @@ In **FS3 weapon configuration**:
 
 | Key           | Value Type  | Description                                                                                                                                                       |
 |---------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **`magic_damage_type:`** | text string | What type of damage does the weapon inflict. There is NO NEED to duplicate damage types for weapons called by spells that already have a damage_type. This is primarily used for weapons not directly called by spells, such as shrapnel. It could also be used for magical weapons that inflict a specific type of damage. Weapons with no 'damage_type' configured inflict the default damage_type. For weapons which should bypass shields all together, use 'Bypass.'   |
+| **`magic_damage_type:`** | text string | What type of damage does the weapon or weapon_special inflict. There is NO NEED to duplicate damage types for weapons called by spells that already have a damage_type. This is primarily used for weapons not directly called by spells, such as shrapnel, or effects one might cast ona  weapon, such as fire. It could also be used for magical weapons that inflict a specific type of damage.
+
+Weapons can only have ONE type of magic_damage; the magic_damage_type on an equipped weapon_special overwrites magic_damage_type on a weapon. A magic sword that does cold damage, but which has a fire weapon special on it, will do fire damage. 
+
+Weapons with no 'damage_type' configured inflict the default damage_type. For weapons which should bypass shields all together, use 'Bypass.'   |
 
 When looking for the damage type a spell inflicts, it checks in this order: 
 
 1) damage_type set on the spell
-2) magic_damage_type set on the weapon
-3) default_damage_type
+2) magic_damage_type set on the weapon_special
+3) magic_damage_type set on the weapon
+4) default_damage_type
 
 
