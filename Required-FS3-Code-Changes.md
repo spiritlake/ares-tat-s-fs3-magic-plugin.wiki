@@ -18,3 +18,31 @@ You'll also need to add a custom newturn hook:
 >    def self.custom_new_turn_reset(combatant)<br>
 >      &nbsp;&nbsp;&nbsp;&nbsp;Magic.spell_newturn(combatant) <br>
 >    end
+
+## Other FS3 Changes
+
+### Defining magic_damage_type on weapon specials for use with [[shields]]
+
+In **plugins\fs3combat\helpers\gear_helper.rb** in `def self.weapon_stat`: 
+
+Replace:
+> value = weapon[stat]<br>
+> return nil if !value
+
+with
+
+> value = weapon[stat]
+
+AND replace:
+
+> if value.is_a? Integer<br>
+>&nbsp;&nbsp;&nbsp;&nbsp;    value = value + special_value<br>
+>end
+
+with
+
+> if value.is_a? Integer<br>
+>&nbsp;&nbsp;&nbsp;&nbsp;    value = value + special_value<br>
+>elsif stat == "magic_damage_type"<br>
+>&nbsp;&nbsp;&nbsp;&nbsp;     value = special_value<br>
+>end
