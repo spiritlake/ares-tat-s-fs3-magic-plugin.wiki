@@ -14,6 +14,7 @@ Because many, many spells tend to work off of FS3 weapons, I suggest creating a 
 | Key                  | Value Type  | Description                                                                                                                                  |
 |----------------------|-------------|----------------------------------------------------------------------------------------------------------------------------------------------|
 | **`is_magic:`**      | true/false  | Is the weapon magic? This prevents it from showing up in the 'weapons' list on game and on the portal, if you have added that [optional code](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/Optional-FS3-Code-Changes) . |
+| **`magic_damage_type:`** | text string | What type of damage does the weapon or weapon_special inflict? Affects what [[[shields]]] protect against.   |
 | **`special_group:`** | text string | The specials group the weapon belongs to.  Only use if you have added the [optional specials group code](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/Optional-FS3-Code-Changes)                                                                                                   |
 
 ### Weapon Specials
