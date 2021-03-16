@@ -17,6 +17,9 @@ Because many, many spells tend to work off of FS3 weapons, I suggest creating a 
 | **`magic_damage_type:`** | text string | What type of damage does the weapon or weapon_special inflict? Affects [[shields]].   |
 | **`special_group:`** | text string | The specials group the weapon belongs to.  Only use if you have added the [optional specials group code](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/Optional-FS3-Code-Changes)                                                                                                   |
 
+### A note on explosive weapons
+Be careful about weapons which include shrapnel. A weapon with shrapnel generates a randomly amount of shrapnel when used (which could be 0). Shrapnel automatically hits. Becauseof this, even if its target has a shield against its damage_type, it will not be stopped by [[shields]], although its damage is reduced.
+
 ### Weapon Specials
 In vanilla FS3, each weapon contains a list of specials that apply to it. The Magic system, however, tends to involve MANY weapons and MANY weapon specials. Because of this, there is [optional specials group code](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/Optional-FS3-Code-Changes) which will allow you to give each weapon a GROUP they belong to, and then allow weapon specials for every weapon in that group. 
 
