@@ -6,7 +6,7 @@ Shields have a chance to stop certain spells entirely by checking the caster's r
 
 A roll less than or equal to the shield's strength is blocked entirely.  If an opposing spell of the correct type makes it through the shield, Endure Fire and Endure Cold will reduce the damage by `-20 - (shield_strength*5)` (out of 100). So a shield of strength 3 will reduce the damage by -35, and a shield of strength 5 will reduce it by -45.
 
-Shields block friendly casting, but do NOT block casting on yourself. 
+Shields block friendly casting, but do NOT block casting on yourself. Shields do NOT block shrapnel hits, but they do reduce damage from shrapnel (this is because of how shrapnel works in core FS3, where you have a randomly generated amount of shrapnel that always hits if the amount of shrapnel > 0).
 
 These spells can be cast both in and out of combat, and a shield will carry over into combat (though not vice versa). Both caster and target must be either in or out of combat - you can't have one in and one out.
 
