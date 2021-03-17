@@ -1,6 +1,6 @@
 Shields offer protection against spells which do a certain damage type, either stopping the spell entirely or reducing the damage.
 
-Shield spells set a shield on the target that is equal to the shield caster's roll - which means that a caster with more dice will usually cast stronger shields. 
+Shield spells set a shield on the target that is equal to the shield caster's roll - which means that a caster with more dice will usually cast stronger shields. Potions give a set shield value of 2.
 
 Shields have a chance to stop certain spells entirely by checking the caster's roll against the strength of the shield. Shields do not stack; if more than one appropriate shield is active, the strongest shield will be used in the check.
 
