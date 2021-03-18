@@ -10,7 +10,7 @@ Configuring a spell to last 2 rounds is, in practice, 2-3 rounds depending on [i
 
 Not every spell effect is coded to last for a certain number of rounds. The spell effects that will count rounds and then auto-expire are: 
 
-* Combat mods (attack_mod, defense_mod, init_mod, lethal_mod, spell_mod)
+* Combat [[mods]] (attack_mod, defense_mod, init_mod, lethal_mod, spell_mod)
 * [[Stances]]
 * [[Shields]]
 * [[Stuns]]
@@ -18,4 +18,5 @@ Not every spell effect is coded to last for a certain number of rounds. The spel
 If you'd like to add other possibilities to this list, you'll need to 
 
 * Add a counter for that spell type in `combatant.rb`
+* Make the cast helper set the counter on cast.
 * Update `spell_combat_newturn_helper.rb` to count down and expire the spell effect. 
