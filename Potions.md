@@ -16,8 +16,9 @@ Potions can have the following spell effects:
 
 * [[Healing]]
 * [[Shields]]
-* Mods
+* [[Mods]]
 * Armor
+* Armor specials
 * Weapons
 * Weapon specials
 * [[Stances]]
