@@ -1,4 +1,4 @@
-Spells are built via configuration options in spell and FS3 config files. Examples may be seen in spells.yml and spells-more.yml. These are provided as EXAMPLES ONLY and should not be used in your game, with the exception of the spells listed in [[shields]].
+Spells are built via configuration options in spell and FS3 config files. Examples may be seen in spells.yml and spells-more.yml. These are provided as EXAMPLES ONLY and should not be used in your game.
 
 ## Setting Up Spell Configuration Files
 
