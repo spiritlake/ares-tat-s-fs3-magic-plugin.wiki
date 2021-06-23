@@ -56,7 +56,7 @@ Because the system was built for a particular game, most core thematic aspects a
 
 My current plans are to work on allowing the following things to be customized:
 
-###Names and labels
+### Names and labels
 
 * School name - Names for magical groupings (ie: Disciplines, Forms, Branches, etc)
 * Groups - Names for the magical groupings characters can learn (ie: Major and Minor School, Primary Discipline, etc.)
@@ -64,7 +64,7 @@ My current plans are to work on allowing the following things to be customized:
 * Spell name - Name for casting magic (ie: Weaves, etc)
 * Magic energy - Name for the magic energy attribute and its resulting fatigue.
 
-###Numbers
+### Numbers
 * Spell learn time - How long you must wait before learning a spell again.
 * Spell XP cost - How much XP a spell of a certain level costs.
 * Spell cap - How many spells a character can learn.
