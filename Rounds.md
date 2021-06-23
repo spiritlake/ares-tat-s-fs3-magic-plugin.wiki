@@ -17,6 +17,6 @@ Not every spell effect is coded to last for a certain number of rounds. The spel
 
 If you'd like to add other possibilities to this list, you'll need to 
 
-* Add a counter for that spell type in `combatant.rb`
+* Add a counter for that spell type in `magic_combatant.rb`
 * Make the cast helper set the counter on cast.
 * Update `spell_combat_newturn_helper.rb` to count down and expire the spell effect. 
