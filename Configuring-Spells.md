@@ -89,11 +89,12 @@ See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armo
 | **`spell_mod:`**   | number     | Mod to spell casting in combat.          |
 | **`rounds:`**      | number     | How many [[rounds]] is the spell in effect?  |
 
-### Healing, Reviving, and Resurrecting
+### Healing, Spell Fatigue, Reviving, and Resurrecting
 
 | Key                 | Value Type | Description                                                                                                                           |
 |---------------------|------------|---------------------------------------------------------------------------------------------------------------------------------------|
-| **`heal_points:`**  | number     | How many points of healing does the spell do? Be sure to read the section   on how magical healing works when choosing these.         |
+| **`heal_points:`**  | number     | How many points of healing does the spell do? Be sure to read the section on how magical healing works when choosing these.         |
+| **`energy_points:`**  | number     | How many points does the spell add to the character's [[magic energy]] pool?     |
 | **`is_res:`**       | true/false | Does the spell return a dead character to life? Does not heal (unless heal points are also configured). See the section on death for more info.                                             |
 | **`is_revive:`**    | true/false | Does the spell revive a knocked out character and return them to the fight? Does not heal (unless heal points are also configured).  |
 | **`auto_revive:`**    | true/false | Does the spell automatically revive a knocked out character and return them to the fight? Sets their action (bypassing the 'you cannot act while KO'd' warning), auto-succeeds the cast, and heals all unhealed damage.  |
