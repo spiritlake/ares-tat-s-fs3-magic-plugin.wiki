@@ -3,4 +3,4 @@ Spells can change the [stance](https://aresmush.com/fs3/fs3-3/combat.html#stance
 ## Stance spell caution
 Although the code continues to exist and work, I personally have depreciated the use of stance spells. Feedback suggested that players dislike stance spells, because it takes away their ability to make personal choices about how they are attacking (for example, they change their stance to reckless and then someone casts a spell which puts them in cover, which removes their stance mods).
 
-Most of the things that can be accomplished with stances can now be accomplished in other ways.
+Most of the things that can be accomplished with stances can now be accomplished in other ways, particularly via the use of [[shields]].
