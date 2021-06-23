@@ -2,7 +2,7 @@ Welcome to the SL Magic system!
 
 ## History 
 
-This system began out of a desire to run a game where a home-grown magic system incorporated with the seamless combat of FS3's combat system. As such, it was built entirely around how FS3 works. It grew over time as I learned ruby and Ares. 
+This system began out of a desire to run a game where a home-grown magic system would work with the seamless combat of FS3's combat system. As such, it was built entirely around how FS3 works. It grew over time as I learned ruby and Ares. 
 
 I began working on this magic system in the summer of 2018. It entered Alpha in September 2018, and we opened Spirit Lake in Beta in January 2019. Since that time, there have been several substantial overhauls and many more minor changes. There are things in the system now that I once swore I'd never code - and many things in the system that I've coded two or three times as I've learned better. 
 
@@ -28,8 +28,9 @@ Utility spells that are not related strictly to combat require GM interpretation
 * Magic is accomplished by casting a spell. 
 * [[Spells]] can create several magical effects at once. 
 * Spell-casting is a result of a School+Magic roll.
+* Spells cost [[magic energy]] to cast. 
 * Spells each have a level. Spells cannot be 'leveled up' - instead, you must learn a new, higher version level of the spell. 
-* Higher level spells are more difficult to cast.
+* Higher level spells are more difficult and require more magic energy to cast.
 * Spells are learned over time. 
 * You must have a spell of the previous level before you can learn a spell of the next level.
 
@@ -55,10 +56,15 @@ Because the system was built for a particular game, most core thematic aspects a
 
 My current plans are to work on allowing the following things to be customized:
 
-* School name - Names for magical groupings(ie: Disciplines, Forms, Branches, etc)
+###Names and labels
+
+* School name - Names for magical groupings (ie: Disciplines, Forms, Branches, etc)
 * Groups - Names for the magical groupings characters can learn (ie: Major and Minor School, Primary Discipline, etc.)
 * Magical ability attribute - Name for the ability which governs magical ability (currently 'Magic').
 * Spell name - Name for casting magic (ie: Weaves, etc)
+* Magic energy - Name for the magic energy attribute and its resulting fatigue.
+
+###Numbers
 * Spell learn time - How long you must wait before learning a spell again.
 * Spell XP cost - How much XP a spell of a certain level costs.
 * Spell cap - How many spells a character can learn.
