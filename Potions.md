@@ -15,6 +15,7 @@ They can be used in or out of combat (although some potion effects aren't really
 Potions can have the following spell effects: 
 
 * [[Healing]]
+* Restoring [[Magic Energy]]
 * [[Shields]]
 * [[Mods]]
 * Armor
