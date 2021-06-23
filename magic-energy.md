@@ -2,6 +2,8 @@ Spells cost magic energy to cast. This is an important part of balancing the sys
 
 The effects of magic energy and fatigue are most noticeable in combat, but they will also apply when characters are outside of combat. Spells cast outside of combat will still affect the magic energy of a character when they join combat.
 
+A character's spell fatigue level and magic energy percentage can be viewed on their 'spells' display.
+
 ## Spending Magic Energy
 
 Every character has a pool of magic energy available to them. Any time they cast a spell, the cost of the spell is subtracted from their total energy pool.
