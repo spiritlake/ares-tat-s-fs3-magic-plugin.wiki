@@ -25,4 +25,4 @@ There is no code for remembering armor specials, because armor tended not to cha
 
 ## Magic Gear in Lists
 
-There is [[Optional-FS3-Code-Changes#remove-magical-weapons--armors-from-lists|optional code]] that will remove magical armors and weapons from the 'armor' and 'weapons' command in game and on the gear page on the web portal.
+There is [[optional code|Optional-FS3-Code-Changes#remove-magical-weapons--armors-from-lists]] that will remove magical armors and weapons from the 'armor' and 'weapons' command in game and on the gear page on the web portal.
