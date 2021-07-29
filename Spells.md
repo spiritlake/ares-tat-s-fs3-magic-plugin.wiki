@@ -21,7 +21,7 @@ Spells can accomplish many things.
 
 ## Utility Spells
 
-There's an endless level of creativity to be found in what I call 'utility' spells - that is, spells where the system simply rolls for success, but does not perform any other coded action. As long as the effect only impacts //story// and not //mechanics//, it is a utility spell - and there is no limit to them. 
+There is an endless level of creativity to be found in what I call 'utility' spells - that is, spells where the system simply rolls for success, but does not perform any other coded action. As long as the effect only impacts _story _and not _mechanics_, it is a utility spell - and there is no limit to them. 
 
 These are things like speaking telepathically, creating light, changing someone's hair color, walking through walls, and much more. In these instances, it is up to the GM or the players to determine the exact effect and their consequences.
 
@@ -29,7 +29,7 @@ These are things like speaking telepathically, creating light, changing someone'
 
 All spells will roll for success both in and out of combat, but some spells have extra mechanical functionality that only is only automated when in an [FS3 combat](https://aresmush.com/fs3/fs3-3/combat.html). Outside of combat, these spells essentially become 'utility' spells. You can cast them, but they won't actually DO anything. 
 
-In combat, every spell takes one [[rounds|round]] to cast. Any spell which takes more than one round to cast will need to be GMed in some other way; the system will not track this.
+In combat, every spell takes one [[round|rounds]] to cast. Any spell which takes more than one round to cast will need to be GMed in some other way; the system will not track this.
 
 ### Mods
 
