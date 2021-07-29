@@ -1,4 +1,4 @@
-Spells are built via configuration options in spell and FS3 config files. Examples may be seen in spells.yml and spells-more.yml. These are provided as EXAMPLES ONLY and should not be used in your game.
+Spells are built via configuration options in spell and FS3 config files. Examples may be seen in spells.yml and spells-more.yml. These are provided as **EXAMPLES ONLY** and **should not** be used in your game.
 
 ## Setting Up Spell Configuration Files
 
@@ -12,7 +12,7 @@ The spell's name is the primary value, and **it MUST be in Ruby titlecase**. IE:
 
 These options will be available in most spells.
 
-Any options that are 'false', '0', or that do not apply may simply be left out of the individual spell. **Leaving out a boolean or numberical option implies 'false' or '0'.**
+Any options that are 'false', '0', or that do not apply may simply be left out of the individual spell. **Leaving out a boolean or numerical option implies 'false' or '0'.**
 
 ### Required 
 
