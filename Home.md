@@ -16,12 +16,14 @@ The code should do almost all of the work for you, freeing players and GMs to fo
 
 Utility spells that are not related strictly to combat require GM interpretation, but no OOC tracking. 
 
+This also means that the magic system is largely limited to things FS3 can do. There are no conditions like poison, no damage over time, etc. 
+
 
 ## Overview
 
 * Magic is divided by Schools, with certain spells belonging to certain Schools. 
-* Characters have a Major School and Minor School. These are represented by groups.
-* Magic is an attribute; Schools are Actions Skills.
+* Characters have a Major School and Minor School. These are represented by [groups](https://aresmush.com/tutorials/config/config-basics/groups.html#undefined).
+* Magic is an [Attribute](https://aresmush.com/fs3/fs3-3/tweaking-fs3.html#attributes); Schools are [Actions Skills](https://aresmush.com/fs3/fs3-3/tweaking-fs3.html#action-skills).
 
 ### Spells
 
@@ -33,6 +35,7 @@ Utility spells that are not related strictly to combat require GM interpretation
 * Higher level spells are more difficult and require more magic energy to cast.
 * Spells are learned over time. 
 * You must have a spell of the previous level before you can learn a spell of the next level.
+* Only a certain number of spells can be learned.
 
 [[Spells]] are entirely customizable in the SL magic system. They can accomplish a wide variety of effects, including applying modifiers, inflicting damage, doing an FS3 attack, applying a shield to prevent damage, healing, and more. 
 
@@ -47,8 +50,9 @@ Utility spells that are not related strictly to combat require GM interpretation
 
 * [[Magic items]] can bestow certain mods or spells on those who equip them.
 * Only one magic item can be equipped at a time.
+* Magic items can be automatically bought or added by staff.
 
-[[Magic Items]] are completely customizable. There is no system for crafting magical items; they can only be added by staff. 
+[[Magic Items]] are completely customizable. There is no system for crafting magical items; they can only be added to the system by staff. 
 
 ## Customization
 
@@ -65,6 +69,7 @@ My current plans are to work on allowing the following things to be customized:
 * Magic energy - Name for the magic energy attribute and its resulting fatigue.
 
 ### Numbers
+
 * Spell learn time - How long you must wait before learning a spell again.
 * Spell XP cost - How much XP a spell of a certain level costs.
 * Spell cap - How many spells a character can learn.
