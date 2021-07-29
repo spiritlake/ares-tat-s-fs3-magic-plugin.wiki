@@ -28,6 +28,7 @@ Many things can affect your success rates in spellcasting and attack in general:
 
 * Luck adds 3 dice to your spell casting (`combat/luck spell`)
 * Stances affecting your 'attack' roll add or remove dice to your spell casting (`combat/stances`)
+* Spells can add positive or negative modifiers to your casting.
 * Damage removes dice from your spell casting (`damage`)
 * Being distracted or having high stress (a result of lots of enemies targeting you) removes dice from your spell casting - you can see these in the combat log.
 <br>
