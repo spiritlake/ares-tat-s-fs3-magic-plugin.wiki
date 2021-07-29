@@ -1,9 +1,11 @@
 
 
 # Rolling Spell Success
+
 Spells base their success on a roll of Magic+School+mods. In combat, spells which take a combat action such as 'attack' or 'stun', roll the same as their FS3 counterparts with the addition of some modifiers.
 
 ##Spell Level Mods
+
 Higher level spells are rolled with a negative difficulty modifier equal to its level.
 
 | Level | Modifier|
