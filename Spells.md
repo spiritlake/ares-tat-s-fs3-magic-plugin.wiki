@@ -1,0 +1,75 @@
+Spells create a magical effect or a combination of magical effects. All spells can be cast both in and out of combat, but they may have slightly different coded effects in each.
+
+Spells each have a level. Spells cannot be 'leveled up' - instead, you must learn a new, higher version level of the spell. Higher level spells are more difficult to cast, and they cost more [[magic energy]]. 
+
+# Creating Spells
+
+Spells are created via configuration files. See [[configuring spells]] for more information on inputting spells into the system. 
+
+See [[balancing spells]] for some thoughts on how to create a semi-balanced spell system.
+
+# Learning Spells
+
+Spells, like FS3 action skills, can only be [learned](https://aresmush.com/tutorials/config/fs3skills_xp.html#days_between_learning) once every X days. You can configure how many days must pass between learning in 'magic.yml' (`days_between_learning_spells`). The default is 7 days. 
+
+You'll likely want to raise your [weekly XP](https://aresmush.com/tutorials/config/fs3skills_xp.html#periodic_xp) to 2 or 3 to account for the XP cost of learning spells.
+
+
+# Spell Effects
+
+Spells can accomplish many things. 
+
+## Utility Spells
+
+There's an endless level of creativity to be found in what I call 'utility' spells - that is, spells where the system simply rolls for success, but does not perform any other coded action. As long as the effect only impacts //story// and not //mechanics//, it is a utility spell - and there is no limit to them. 
+
+These are things like speaking telepathically, creating light, changing someone's hair color, walking through walls, and much more. In these instances, it is up to the GM or the players to determine the exact effect and their consequences.
+
+## FS3 Combat
+
+All spells will roll for success both in and out of combat, but some spells have extra mechanical functionality that only is only automated when in an [FS3 combat](https://aresmush.com/fs3/fs3-3/combat.html). Outside of combat, these spells essentially become 'utility' spells. You can cast them, but they won't actually DO anything. 
+
+In combat, every spell takes one [[rounds|round]] to cast. Any spell which takes more than one round to cast will need to be GMed in some other way; the system will not track this.
+
+### Mods
+
+Spells can apply mods which last for a certain number of [[rounds]]. Mods can be made to attack, defense, initiative, spell casting, or any combination of the above. 
+
+In combat, the mods are applied automatically. Out of combat, players will need to remember to cast with the appropriate mods.
+
+### Gear
+
+Spells can equip a character with armor, a weapon, armor specials, or weapon specials. Read more about [[Magic Gear]].
+
+### Attacks
+
+Attack spells both equip a weapon and attack with it in the same round. This is meant for weapons which are 'single use'. IE, you should not cast Fireball and then do `combat/attack` with Fireball equipped in the next round (although the code will let you - I should change that). 
+
+### Stuns
+
+A stun is any spell which prevents the target from taking an action for a number of [[rounds]]. Read more about [[stuns]].
+
+### Stances
+
+Stance spells change the stance of a target. Read more about [[stances]].
+
+### Reviving and Resurrecting 
+
+Reviving someone works the same as rallying them. It brings them back from a KO and allows them to act in the next round. Unlike combat/hero, it does NOT heal them, although it does stop the [[death]] counter if you are using death.
+
+Resurrecting brings someone back from the dead and revives them. It does NOT heal them. 
+
+## Healing & Magical Energy
+
+Healing and spells which return [[magic energy]] work outside of combat. Healing spells work on the same process as FS3's [treat](https://aresmush.com/fs3/fs3-3/combat-mechanics.html#treat) command. 
+
+Read more about [[healing]] and [[Magic-Energy#regaining-magic-energy|restoring magic energy]].
+
+## Shields
+
+Shields offer protection against spells which do a certain damage type, either stopping the spell entirely or reducing the damage.
+
+Read more about [[shields]].
+
+
+# Spell Mechanics
