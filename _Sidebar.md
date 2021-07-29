@@ -7,6 +7,7 @@
   * [[Magic Energy]]
   * [[Magic Gear]]
   * [[Mods]]
+  * [[Reviving & Resurrecting]]
   * [[Rolls]]
   * [[Shields]]
   * [[Spell Success Mechanics]]
