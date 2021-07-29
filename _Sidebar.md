@@ -1,5 +1,7 @@
 * [[Overview|Home]]
   * [[Getting Started]]
+
+* [[Death]]
 * [[Schools]]
 * [[Spells]]
   * [[Attacks]]
@@ -13,13 +15,15 @@
   * [[Spell Success Mechanics]]
   * [[Stances]]
   * [[Stuns]]
-* [[Potions]]
 * [[Magic Items]]
+* [[Potions]]
+
 * [[Configuration]]
   * [[General Configuration]]
   * [[Configuring Spells]]
   * [[Balancing Spells]]
   * [[Rounds]]
+
 * Code
   * [[Required FS3 Code]]
   * [[Optional FS3 Code]]
