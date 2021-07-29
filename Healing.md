@@ -1,4 +1,4 @@
-Healing and spells which return [[magic energy]] work outside of combat. Healing spells work on the same process as FS3's [treat](https://aresmush.com/fs3/fs3-3/combat-mechanics.html#treat) command. 
+Healing works outside of combat. Healing spells work on the same process as FS3's [treat](https://aresmush.com/fs3/fs3-3/combat-mechanics.html#treat) command. 
 
 A wound can be healed or treated once, and only within a short period of time after obtaining the wound. Once a wound has begun to heal, either via a spell, treatment, or the healing cron, it cannot be healed or treated further. 
 
