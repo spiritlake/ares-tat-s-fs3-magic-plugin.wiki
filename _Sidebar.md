@@ -1,4 +1,5 @@
 * [[Overview|Home]]
+  * [[Getting Started]]
 * [[Schools]]
 * [[Spells]]
   * [[Attacks]]
