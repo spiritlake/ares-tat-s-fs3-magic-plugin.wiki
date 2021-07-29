@@ -18,9 +18,9 @@ Potions can have the following spell effects:
 * Restoring [[Magic Energy]]
 * [[Shields]]
 * [[Mods]]
-* Armor
-* Armor specials
-* Weapons
-* Weapon specials
+* [[Armor|magic gear]]
+* [[Armor specials|Magic-Gear#weapon-and-armor-specials]]
+* [[Weapons|magic gear]]
+* [[Weapon specials|Magic-Gear#weapon-and-armor-specials]]
 * [[Stances]]
 * [[Rolls]]
