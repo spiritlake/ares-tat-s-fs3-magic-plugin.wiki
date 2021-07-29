@@ -63,7 +63,7 @@ Resurrecting brings someone back from the dead and revives them. It does NOT hea
 
 Healing and spells which return [[magic energy]] work outside of combat. Healing spells work on the same process as FS3's [treat](https://aresmush.com/fs3/fs3-3/combat-mechanics.html#treat) command. 
 
-Read more about [[healing]] and [[Magic-Energy#regaining-magic-energy|restoring magic energy]].
+Read more about [[healing]] and [[restoring magic energy|Magic-Energy#regaining-magic-energy]].
 
 ## Shields
 
@@ -73,3 +73,7 @@ Read more about [[shields]].
 
 
 # Spell Mechanics
+
+Spells base their success on a roll of Magic+School+mods. Higher level spells are more difficult to cast. This is reflected via negative mods that increase with the spell level. 
+
+Read more about the [[mechanics of spellcasting|Spell Success Mechanics]].
