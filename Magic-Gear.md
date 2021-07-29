@@ -22,3 +22,7 @@ Casting spells means frequent swapping of weapons, often from something mundane,
 [Optional code](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/Optional-FS3-Code-Changes#remember-magical-weapon-specials) can be added to allow the system to 'remember' the weapon specials that have been equipped on a weapon so that it is maintained when the character swaps back to it.
 
 There is no code for remembering armor specials, because armor tended not to change. 
+
+## Magic Gear in Lists
+
+There is [[Optional-FS3-Code-Changes#remove-magical-weapons--armors-from-lists|optional code]] that will remove magical armors and weapons from the 'armor' and 'weapons' command in game and on the gear page on the web portal.
