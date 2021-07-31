@@ -13,7 +13,7 @@ Unlike most other spells, attack spells cannot have other effects such as stunni
 
 Attack spells roll:
 
-1. For success - is the spell successfully cast?
+1. For success - is the spell successfully cast? How much [[magic energy]] does it subtract?
 2. To determine the attack's success - does the spell hit? What damage is done?
 
 Read more about [[Spell Success Mechanics]].
