@@ -1,4 +1,4 @@
-Some spells have no coded effect beyond the success roll, which determines whether the spell fails or succeeds and tracks the expenditure of [[magic energy]]. These are marked in [[spell configuration|configuring spells]] by setting `is_roll` to true.
+Some spells have no coded effect beyond the success roll, which determines whether the spell fails or succeeds and tracks the expenditure of [[magic energy]]. 
 
 These are what I call 'utility' spells. As long as the effect only impacts _story _and not mechanics, it is a utility spell - and there is no limit to them.
 
@@ -9,3 +9,16 @@ While these spells may at first glance seem to be the least important spells, th
 A spell to travel anywhere in the world SEEMS fun - and it is, the first few times. Then you begin to realize that you've eliminated the fun of travel RP, the dramatic tension of having no easy escape, the possibility of 'stuck in an elevator,' and many other fun RP tropes. 
 
 Think carefully about utility spells and their limits. Be are creative as possible - because your players absolutely will be!
+
+## Configuration
+`is_roll: true`
+
+## Mechanics
+
+These spells roll:
+
+1. For success - is the spell successfully cast? How much [[magic energy]] does it subtract?
+
+There are no other coded effects.
+
+Read more about [[Spell Success Mechanics]].
