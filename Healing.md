@@ -1,4 +1,16 @@
-Healing works outside of combat. Healing spells work on the same process as FS3's [treat](https://aresmush.com/fs3/fs3-3/combat-mechanics.html#treat) command. 
+Healing works both in and out of combat and is, in concept, fairly straightforward. It's good to understand how [wounds and healing work in FS3](https://www.aresmush.com/fs3/fs3-3/combat.html#healing). FS3 does not have a concept of 'hit points', but it does have 'healing points' which are applied to heal a wound from one level to the next. This is important to keep in mind when configuring spells which heal.
+
+## Configuration
+
+`heal_points: <number_of_heal_points>` 	
+
+Keep in mind what you have set in your [FS3 damage config](https://aresmush.com/tutorials/config/fs3combat_damage.html#healing_points) . You can adjust how many healing points it takes to move from one wound level to the next.
+
+Spells which heal can also have other [[magical effects|Spells#spell-effects]].
+
+## Mechanics
+
+Healing spells work on the same process as FS3's [treat](https://aresmush.com/fs3/fs3-3/combat-mechanics.html#treat) command. 
 
 A wound can be healed or treated once, and only within a short period of time after obtaining the wound. Once a wound has begun to heal, either via a spell, treatment, or the healing cron, it cannot be healed or treated further. 
 
@@ -8,5 +20,8 @@ A healing spell searches for the worst treatable wound, then applies as many hea
 
 Healing a wound always greatly reduces the wound modifier in combat, and thus improves the roll of the character healed.
 
+Healing spells roll:
 
-See [FS3 Healing](https://www.aresmush.com/fs3/fs3-3/combat.html#healing) for more information on how wounds and healing work in FS3.
+1. For success - is the spell successfully cast? How much [[magic energy]] does it subtract?
+
+Read more about [[Spell Success Mechanics]]. 
