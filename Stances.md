@@ -6,3 +6,19 @@ Although the code continues to exist and work, I personally have depreciated the
 Most of the things that can be accomplished with stances can now be accomplished in other ways, particularly via the use of [[shields]].
 
 The primary use case for stance spells which remains is for spells which should mark someone as 'hidden' until they attack.
+
+## Configuration
+
+`stance: <name_of_stance>`
+
+**Must match an [FS3 stance](https://aresmush.com/fs3/fs3-3/combat.html#stance). You can read about configuring those [here](https://aresmush.com/tutorials/config/fs3combat_misc.html#stances).** 
+
+## Mechanics
+Stance spells only work in combat.
+
+Stance spells:
+
+1.    Roll for success - is the spell successfully cast? How much [[magic energy]] does it subtract?
+2.  Change the target's stance.
+
+Read more about [[Spell Success Mechanics]].
