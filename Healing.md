@@ -20,8 +20,10 @@ A healing spell searches for the worst treatable wound, then applies as many hea
 
 Healing a wound always greatly reduces the wound modifier in combat, and thus improves the roll of the character healed.
 
-Healing spells roll:
+Healing spells:
 
-1. For success - is the spell successfully cast? How much [[magic energy]] does it subtract?
+1. Roll for success - is the spell successfully cast? How much [[magic energy]] does it subtract?
+2. Apply the specified number of healing points to the target's worst wound.
+3. Mark the wound as treated.
 
 Read more about [[Spell Success Mechanics]]. 
