@@ -1,6 +1,6 @@
 Some spells have no coded effect beyond the success roll, which determines whether the spell fails or succeeds and tracks the expenditure of [[magic energy]]. 
 
-These are what I call 'utility' spells. As long as the effect only impacts _story _and not mechanics, it is a utility spell - and there is no limit to them.
+These are what I call 'utility' spells. As long as the effect only impacts _story _ and not mechanics, it is a utility spell - and there is no limit to them.
 
 These are things like speaking telepathically, creating light, changing someone's hair color, walking through walls, and much more. In these instances, it is up to the GM or the players to determine the exact effect and their consequences.
 
