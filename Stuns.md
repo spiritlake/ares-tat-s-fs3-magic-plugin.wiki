@@ -16,6 +16,8 @@ Stuns (like subdues) require a melee weapon, and roll the skill listed in the we
 
 `weapon: <name_of_melee_weapon>`
 
+**Be sure there is a weapon that matches weapon_name.** See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armor, and specials for spells.
+
 Stuns CAN be configured with a damage type which makes them susceptible to [[shields]], but they do not actually do damage. The damage_type will only control whether certain shields have a chance to block them.
 
 `damage_type: <damage type>`
@@ -29,6 +31,7 @@ Stuns last for a certain number of [[rounds]] and auto-expire when those rounds 
 Stun spells: 
 
 1. Roll for success - is the spell successfully cast? How much [[magic energy]] does it subtract?
-2. Roll to determine stun success - does the stun take effect, or does the target resist the stun. 
-3. If successful, apply the stun and begin the round count. It the target does not escape, it will tell you how many rounds are left after each turn.
-4. Auto-expire when the number of rounds have passed.
+2. Check to see whether a [[shield|shields]] will block the stun. 
+3. Determine stun success - does the stun take effect, or does the target resist the stun?
+4. If successful, apply the stun and begin the round count. It the target does not escape, it will tell you how many rounds are left after each turn.
+5. Auto-expire when the number of rounds have passed.
