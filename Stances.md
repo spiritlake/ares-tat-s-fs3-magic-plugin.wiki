@@ -13,12 +13,17 @@ The primary use case for stance spells which remains is for spells which should 
 
 **Must match an [FS3 stance](https://aresmush.com/fs3/fs3-3/combat.html#stance). You can read about configuring those [here](https://aresmush.com/tutorials/config/fs3combat_misc.html#stances).** 
 
+Stances can be configured with a damage type which makes them susceptible to shields, but they do not actually do damage. The damage_type will only control whether certain shields have a chance to block them. Spells without a damage_type will use the default damage_type.
+
+`damage_type: <damage type>`
+
 ## Mechanics
 Stance spells only work in combat.
 
 Stance spells:
 
-1.    Roll for success - is the spell successfully cast? How much [[magic energy]] does it subtract?
-2.  Change the target's stance.
+1. Roll for success - is the spell successfully cast? How much [[magic energy]] does it subtract?
+2. Check to see whether a [[shield|shields]] will block the spell.
+3.  Change the target's stance.
 
 Read more about [[Spell Success Mechanics]].
