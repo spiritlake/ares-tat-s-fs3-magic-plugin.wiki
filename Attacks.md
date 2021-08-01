@@ -21,6 +21,6 @@ Attack spells:
 1. Roll for success - is the spell successfully cast? How much [[magic energy]] does it subtract?
 2. Roll the target's defensive skill to determine the attack's success - does the spell hit? 
 3. Check to see whether a [[shield|shields]] will block the attack. 
-3. Determine damage done. If an applicable shield is in effect, it will reduce the damage.
+3. Determine damage done. If an applicable shield is in effect but it did not manage to block the attack entirely, it will reduce the damage.
 
 Read more about [[Spell Success Mechanics]].
