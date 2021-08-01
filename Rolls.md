@@ -11,13 +11,19 @@ A spell to travel anywhere in the world SEEMS fun - and it is, the first few tim
 Think carefully about utility spells and their limits. Be are creative as possible - because your players absolutely will be!
 
 ## Configuration
-`is_roll: true`
+`roll: true`
+
+`damage_type: <damage_type>` 
+
+Utility spells can be configured with a damage type which makes them susceptible to shields, but they do not actually do damage. The damage_type will only control whether certain shields have a chance to block them. Spells without a damage_type will use the default damage_type.
 
 ## Mechanics
 
 These spells roll:
 
 1. For success - is the spell successfully cast? How much [[magic energy]] does it subtract?
+2. Check to see whether a shield will block the spell.
+3. Emit a message.
 
 There are no other coded effects.
 
