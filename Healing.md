@@ -25,5 +25,6 @@ Healing spells:
 1. Roll for success - is the spell successfully cast? How much [[magic energy]] does it subtract?
 2. Apply the specified number of healing points to the target's worst wound.
 3. Mark the wound as treated.
+4. Stop the [[death]] counter, if you're using death.
 
 Read more about [[Spell Success Mechanics]]. 
