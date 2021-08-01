@@ -40,8 +40,12 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 | **`desc:`**         | text string | Spell description                                                                                                                                                                               |
 | **`effect`**        | text string | What the effect category is. Best to be consistent here - the spell   search draws from a list of all effects, so different spacing and   capitalization matters.                               |
 
+## [[Healing]] and [[Restoring Magic Energy|Magic Energy]]
 
-
+| Key                 | Value Type | Description                                                                                                                           |
+|---------------------|------------|---------------------------------------------------------------------------------------------------------------------------------------|
+| **`heal_points:`**  | number     | How many points of healing does the spell do? Be sure to read the section on how magical healing works when choosing these.         |
+| **`energy_points:`**  | number     | How many points does the spell add to the character's [[magic energy]] pool?     |
 
 ## FS3 Combat Spells
 
@@ -91,12 +95,10 @@ See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armo
 | **`spell_mod:`**   | number     | Mod to spell casting in combat.          |
 | **`rounds:`**      | number     | How many [[rounds]] is the spell in effect?  |
 
-### [[Healing]], [[Spell Fatigue|Magic Energy]], [[Reviving, and Resurrecting|Reviving and Resurrecting]]
+### [[Reviving, and Resurrecting|Reviving and Resurrecting]]
 
 | Key                 | Value Type | Description                                                                                                                           |
 |---------------------|------------|---------------------------------------------------------------------------------------------------------------------------------------|
-| **`heal_points:`**  | number     | How many points of healing does the spell do? Be sure to read the section on how magical healing works when choosing these.         |
-| **`energy_points:`**  | number     | How many points does the spell add to the character's [[magic energy]] pool?     |
 | **`is_res:`**       | true/false | Does the spell return a dead character to life? Does not heal (unless heal points are also configured). See the section on death for more info.                                             |
 | **`is_revive:`**    | true/false | Does the spell revive a knocked out character and return them to the fight? Does not heal (unless heal points are also configured).  |
 | **`auto_revive:`**    | true/false | Does the spell automatically revive a knocked out character and return them to the fight? Sets their action (bypassing the 'you cannot act while KO'd' warning), auto-succeeds the cast, and heals all unhealed damage.  |
@@ -105,7 +107,6 @@ See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armo
 
 | Key              | Value Type | Description                                                      |
 |------------------|------------|------------------------------------------------------------------|
-| **`damage_type:`** | text string | What type of damage does the spell inflict. Consistency is important. Despite its name, this does not have to imply actual physical damage, but is instead about what type of magic [[shields]] block. Spells with no 'damage_type' configured inflict the (configurable) default damage type. For spells which should bypass shields all together (for example, a spell that draws the air from your lungs), use 'Bypass.'        |
 | **`is_shield:`** | true/false | Is the spell a [shield](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/Shields)? |
 | **`rounds:`**    | number     | How many [[rounds]] is the spell in effect?                         |
 | **`shields_against`** | text string | What type of damage does a shield protect against? Use a specific damage type to affect only one, or 'All' to affect all damage types. Spells with no 'damage_type' configured inflict the (configurable) default damage type. Spells which should bypass a shield check should have a 'damage_type' of Bypass.
@@ -115,5 +116,7 @@ See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armo
 | Key           | Value Type  | Description                                                                                                                                                                    |
 |---------------|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **`stance:`** | text string | Changes the [stance](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/Stances) of the target. Must match an [FS3 stance](https://aresmush.com/fs3/fs3-3/combat.html#stance). You can read about configuring those   [here](https://aresmush.com/tutorials/config/fs3combat_misc.html#stances). |
+| **`damage_type:`** | text string | What type of damage does the spell inflict. Consistency is important. This is how [[shields]] know what spells they affect. Spells with no 'damage_type' configured inflict the (configurable) default damage type. For spells which should bypass shields all together (for example, a spell that draws the air from your lungs), use 'Bypass.'         |
+| **`rounds:`**    | number     | How many [[rounds]] is the spell in effect?                         |
 
 
