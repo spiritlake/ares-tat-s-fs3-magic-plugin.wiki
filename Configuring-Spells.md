@@ -49,7 +49,7 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 
 See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armor, and specials for spells.
 
-### Attacks 
+### [[Attacks]] 
 
 | Key                     | Value Type  | Description                                                                                                                                   |
 |-------------------------|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
@@ -59,12 +59,14 @@ See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armo
 | **`fs3_attack:`**       | true/false  | Does the spell trigger an attack (including suppressing) when   cast. These spells change weapons and attack with them in a single   action.  |
 | **`weapon:`**           | text string | If the spell requires a weapon, what is the weapon? Requires a matching FS3 weapon configured. Weapon names should use the spell name, because some code uses the weapon name to determine the spell cast.                                          |
 
-### Stuns
+### [[Stuns]]
 
 | Key            | Value Type | Description                                                    |
 |----------------|------------|----------------------------------------------------------------|
 | **`is_stun:`** | true/false | Is the spell a [stun](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/Stuns)? Spells can ONLY stun OR attack, not both. |
 | **`rounds:`**  | number     | How many [[rounds]] is the spell in effect?    |
+| **`damage_type:`** | text string | What type of damage does the spell inflict. Consistency is important. This is how [[shields]] know what spells they affect. Spells with no 'damage_type' configured inflict the (configurable) default damage type. For spells which should bypass shields all together (for example, a spell that draws the air from your lungs), use 'Bypass.'         |
+| **`weapon:`**           | text string | What is the weapon? For stuns, must be a melee weapon.Requires a matching FS3 weapon configured. Weapon names should use the spell name, because some code uses the weapon name to determine the spell cast.    
 
 ### Armor
 
@@ -72,14 +74,14 @@ See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armo
 |---------------|-------------|-----------------------------------------------------------------------------------------------|
 | **`armor:`**  | text string | If the spell requires a armor, what is the armor? Requires a matching [FS3 armor](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/FS3_Special_Configuration) configured. |
 
-### Weapons
+### [[Weapons|Magic Gear]]
 
 | Key                    | Value Type  | Description                                                                                                       |
 |------------------------|-------------|-------------------------------------------------------------------------------------------------------------------|
 | **`weapon:`**          | text string | If the spell requires a weapon, what is the weapon? Requires a matching [FS3 weapon](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/FS3_Special_Configuration) configured.                  |
 | **`weapon_specials:`** | text string | If the spell requires a weapon_special, what is the special? Requires a matching [FS3 weapon_special](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/FS3_Special_Configuration) configured. |
 
-### Combat Mods
+### [[Mods]]
 
 | Key                | Value Type | Description                              |
 |--------------------|------------|------------------------------------------|
@@ -89,7 +91,7 @@ See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armo
 | **`spell_mod:`**   | number     | Mod to spell casting in combat.          |
 | **`rounds:`**      | number     | How many [[rounds]] is the spell in effect?  |
 
-### Healing, Spell Fatigue, Reviving, and Resurrecting
+### [[Healing]], [[Spell Fatigue|Magic Energy]], [[Reviving, and Resurrecting|Reviving and Resurrecting]]
 
 | Key                 | Value Type | Description                                                                                                                           |
 |---------------------|------------|---------------------------------------------------------------------------------------------------------------------------------------|
@@ -99,7 +101,7 @@ See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armo
 | **`is_revive:`**    | true/false | Does the spell revive a knocked out character and return them to the fight? Does not heal (unless heal points are also configured).  |
 | **`auto_revive:`**    | true/false | Does the spell automatically revive a knocked out character and return them to the fight? Sets their action (bypassing the 'you cannot act while KO'd' warning), auto-succeeds the cast, and heals all unhealed damage.  |
 
-### Shields
+### [[Shields]]
 
 | Key              | Value Type | Description                                                      |
 |------------------|------------|------------------------------------------------------------------|
@@ -108,7 +110,7 @@ See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armo
 | **`rounds:`**    | number     | How many [[rounds]] is the spell in effect?                         |
 | **`shields_against`** | text string | What type of damage does a shield protect against? Use a specific damage type to affect only one, or 'All' to affect all damage types. Spells with no 'damage_type' configured inflict the (configurable) default damage type. Spells which should bypass a shield check should have a 'damage_type' of Bypass.
 
-### Stances
+### [[Stances]]
 
 | Key           | Value Type  | Description                                                                                                                                                                    |
 |---------------|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
