@@ -35,4 +35,4 @@ Characters can own as many items as the like, but may only have one item equippe
 
 Mods added by items stack with mods gained by spells, luck, or GMs. Read more about [[spell success mechanics]]. 
 
-Spells added by items do not count toward the overall spell cap.
+Spells added by items do not count toward the overall spell cap. Spells which fall outside the caster's Schools are rolled as Magic*3 rather than Magic+School.
