@@ -9,11 +9,18 @@ Unlike most other spells, attack spells cannot have other effects such as stunni
 
 **Be sure there is a weapon that matches weapon_name.** See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armor, and specials for spells.
 
+
+`damage_type: <damage type>`
+
+Damage types affect which [[shields]] have a chance of blocking the attack or reducing its damage.
+
 ## Mechanics
 
-Attack spells roll:
+Attack spells:
 
-1. For success - is the spell successfully cast? How much [[magic energy]] does it subtract?
-2. To determine the attack's success - does the spell hit? What damage is done?
+1. Roll for success - is the spell successfully cast? How much [[magic energy]] does it subtract?
+2. Roll the target's defensive skill to determine the attack's success - does the spell hit? 
+3. Check to see whether a [[shield|shields]] will block the attack. 
+3. Determine damage done. If an applicable shield is in effect, it will reduce the damage.
 
 Read more about [[Spell Success Mechanics]].
