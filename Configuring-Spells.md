@@ -68,7 +68,7 @@ See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armo
 | **`damage_type:`** | text string | What type of damage does the spell inflict. Consistency is important. This is how [[shields]] know what spells they affect. Spells with no 'damage_type' configured inflict the (configurable) default damage type. For spells which should bypass shields all together (for example, a spell that draws the air from your lungs), use 'Bypass.'         |
 | **`weapon:`**           | text string | What is the weapon? For stuns, must be a melee weapon.Requires a matching FS3 weapon configured. Weapon names should use the spell name, because some code uses the weapon name to determine the spell cast.    
 
-### Armor
+### [[Armor|Magic Gear]]
 
 | Key           | Value Type  | Description                                                                                   |
 |---------------|-------------|-----------------------------------------------------------------------------------------------|
