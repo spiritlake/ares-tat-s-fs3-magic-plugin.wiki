@@ -18,7 +18,7 @@ Stuns (like subdues) require a melee weapon, and roll the skill listed in the we
 
 **Be sure there is a weapon that matches weapon_name.** See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armor, and specials for spells.
 
-Stuns CAN be configured with a damage type which makes them susceptible to [[shields]], but they do not actually do damage. The damage_type will only control whether certain shields have a chance to block them.
+Stuns CAN be configured with a damage type which makes them susceptible to [[shields]], but they do not actually do damage. The damage_type will only control whether certain shields have a chance to block them. Spells without a damage_type will use the default damage_type.
 
 `damage_type: <damage type>`
 
