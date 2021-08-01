@@ -9,7 +9,7 @@ In **plugins\fs3combat\commands\gear\armor_list_cmd.rb** replace
 
 with 
 
->         template = GearListTemplate.new Magic.armors, t('fs3combat.armor_title')
+>         template = GearListTemplate.new Magic.mundane_armors, t('fs3combat.armor_title')
 
 In **plugins\fs3combat\commands\gear\weapons_list_cmd.r**b replace
 
