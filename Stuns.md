@@ -35,3 +35,5 @@ Stun spells:
 3. Determine stun success - does the stun take effect, or does the target resist the stun?
 4. If successful, apply the stun and begin the round count. It the target does not escape, it will tell you how many rounds are left after each turn.
 5. Auto-expire when the number of rounds have passed.
+
+Read more about [[Spell Success Mechanics]].
