@@ -77,6 +77,7 @@ See [[FS3 Special Configuration]] for more info on configuring FS3 weapons, armo
 | Key           | Value Type  | Description                                                                                   |
 |---------------|-------------|-----------------------------------------------------------------------------------------------|
 | **`armor:`**  | text string | If the spell requires a armor, what is the armor? Requires a matching [FS3 armor](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/FS3_Special_Configuration) configured. |
+| **`armor_specials:`**  | text string |  If the spell requires an armor special, what is the special? Requires a matching [FS3 weapon_special](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/FS3_Special_Configuration) configured. |
 
 ### [[Weapons|Magic Gear]]
 
