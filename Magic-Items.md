@@ -8,6 +8,8 @@ Magic Items can give the bearer the following magical effects:
 
 Keep in mind that these are essentially permanent extra dice or spells, and be careful about allowing them to become too powerful. Remember that a +/-3 mod is a significant change.
 
+## Potions
+
 [[Potions]] are similar to magic items and show in the `items` inventory. They can also be bought using `item/buy`. Their price can be set by configuring a 'Potion' item and setting its cost.
 
 ## Configuration
