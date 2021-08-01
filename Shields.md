@@ -1,29 +1,10 @@
-Shields offer protection against spells which do a certain damage type, either stopping the spell entirely or reducing the damage.
+Shields offer protection against spells which do a certain damage type, either stopping the spell entirely or reducing the damage of an attack.
 
 Shields block friendly casting, but do NOT block casting on yourself or the use of a potion. Shields can be cast both in and out of combat, and a shield will carry over into combat.
 
 Shields do not stack; if more than one appropriate shield is active, the strongest shield will be used.
 
-## Shield Math
-
-### Strength
-
-* Shield spells set a shield on the target that is equal to the shield caster's roll - which means that a caster with more dice will usually cast stronger shields. 
-* Potions give a set shield value of 2.
-
-### Shields vs combat attacks
-
-Shields have a chance to stop certain spells entirely by checking the caster's roll against the strength of the shield. 
-
-* A roll less than or equal to the shield's strength is blocked entirely.  
-* A damage-inflicting attack which is not stopped by the shield will reduce the damage by `-20 - (shield_strength*5)` (out of 100). So a shield of strength 3 will reduce the damage by -35, and a shield of strength 5 will reduce it by -45.
-* Shields do NOT block shrapnel hits, but they do reduce damage from shrapnel (this is because of how shrapnel works in core FS3, where you have a randomly generated amount of shrapnel that always hits if the amount of shrapnel > 0).
-
-### Shields out of combat
-
-Spells cast outside of combat will still check to see whether a shield blocks its effects, but the result is simply an emitted message for RP purposes. 
-
-## Configuring Shields & Damage Types
+## Configuration
 
 ### Damage Types and Shields Against
 
@@ -72,4 +53,28 @@ When looking for the damage type a spell inflicts, it checks in this order:
 3) magic_damage_type set on the weapon
 4) default_damage_type
 
+## Mechanics
+
+The spells:
+
+1. Roll for success - is the spell successfully cast? How much [[magic energy]] does it subtract?
+2. Set the shield. 
+3. Track the number of rounds it is active, and auto-expire.
+
+### Strength
+
+* Shield spells set a shield on the target that is equal to the shield caster's roll - which means that a caster with more dice will usually cast stronger shields. 
+* Potions give a set shield value of 2.
+
+### Shields vs combat attacks
+
+Shields have a chance to stop certain spells entirely by checking the caster's roll against the strength of the shield. 
+
+* A roll less than or equal to the shield's strength is blocked entirely.  
+* A damage-inflicting attack which is not stopped by the shield will reduce the damage by `-20 - (shield_strength*5)` (out of 100). So a shield of strength 3 will reduce the damage by -35, and a shield of strength 5 will reduce it by -45.
+* Shields do NOT block shrapnel hits, but they do reduce damage from shrapnel (this is because of how shrapnel works in core FS3, where you have a randomly generated amount of shrapnel that always hits if the amount of shrapnel > 0).
+
+### Shields out of combat
+
+Spells cast outside of combat will still check to see whether a shield blocks its effects, but the result is simply an emitted message for RP purposes. 
 
