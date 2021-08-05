@@ -11,7 +11,19 @@ The two options that control what shield will be in effect against what spell or
 
 The important thing is that your `damage_type`s and `shields_against`s are in sync. These are dynamic and can be changed at any time - you don't need to know every damage type you might ever want at the start.
 
-You can also create a damage_type such as 'Bypass' or 'None', which nothing is configured to shield against. If you add this to your `shields_against_all_exceptions`, those spells will not be affected by any shields.
+You can also create a damage_type which no shields can stop by being sure no spells are configured to `shields_against` that type AND by adding it to your `shields_against_all_exceptions`.
+
+#### Default Notes
+
+There is one default **shields_against** option: 
+
+* All - The shield should protect against all types of damage EXCEPT those listed in `shields_against_all_exceptions`. 
+
+There are three **damage_type**options included. As configured by default: 
+
+* Physical - The spell does general physical damage and should be affected by shields which shield against 'All'
+* Bypass - The spell does damage, but should not be affected by shields which shield against 'All'
+* None - The spell does not do damage, and should not be affected by shields which shield against 'All'
 
 ### Configuration Options
 
@@ -20,8 +32,8 @@ In **magic.yml**:
 | Key           | Value Type  | Description                                                                                                                                                       |
 |---------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **`shields_against_all_exceptions:`** | text string | Shields which protect against 'All' damage types won't protect against damage types listed here.  |
-| **`default_damage_type:`** | text string | Spells without a specified damage type default to this. This MUST have a value.  |
-| **`type_does_damage:`** | true/false | Controls whether a failed shield returns a 'the damage is reduced' message. Some spell/shield combinations may not have physical damage component, such a spell which can read minds.   |
+| **`default_damage_type:`** | text string | Spells without a specified damage type default to this. This MUST have a value. The default is 'Physical', but this can be safely changed. |
+| **`type_does_damage:`** | true/false | Controls whether a failed shield returns a 'the damage is reduced' message. Some spell/shield combinations may not have physical damage component, such a spell which can read minds, or a stun spell that you want to be affected by a shield, but not return the message. Types not listed here will default to false.   |
 
 In **spell configuration**: 
 
@@ -29,7 +41,7 @@ In **spell configuration**:
 |---------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **`is_shield:`** | true/false  | Whether the spell should be cast as a shield.  |
 | **`shields_against:`** | text string | The type of damage a spell protects against. Should be a single damage type or 'All' to protect against all damage types (exceptions can be configured in magic.yml).   |
-| **`damage_type:`** | text string | What type of damage does the spell inflict. Spells with no 'damage_type' configured inflict the default damage type. For spells which should bypass shields all together (for example, a spell that draws the air from your lungs), use 'Bypass' or 'None'.  |
+| **`damage_type:`** | text string | What type of damage does the spell inflict. Spells with no 'damage_type' configured inflict the default damage type. For spells which should bypass shields all together but still do damage (for example, a spell that draws the air from your lungs), use 'Bypass'. For spells which should bypass shields but do not do damage, use 'None'.  |
 
 In **FS3 weapon configuration**: 
 
