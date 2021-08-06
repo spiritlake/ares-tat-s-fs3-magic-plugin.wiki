@@ -46,3 +46,38 @@ with
 >elsif stat == "magic_damage_type"<br>
 >&nbsp;&nbsp;&nbsp;&nbsp;     value = special_value<br>
 >end
+
+### Passing Spell Rolls Properly and Checking FS3 Attacks vs Shields
+
+In **plugins\fs3combat\helpers\actions_helper.rb** in `def self.determine_attack_margin`: 
+
+Replace
+
+`def self.determine_attack_margin(combatant, target, mod = 0, called_shot = nil, mount_hit = false)`
+
+with
+
+`def self.determine_attack_margin(combatant, target, mod = 0, called_shot = nil, mount_hit = false, result = nil)`
+
+AND 
+
+replace 
+
+`attack_roll = FS3Combat.roll_attack(combatant, target, mod - combatant.recoil)`
+
+ with
+
+`result ? attack_roll = result : attack_roll = FS3Combat.roll_attack(combatant, target, mod - combatant.recoil)`
+
+AND 
+
+Directly before `combatant.log`
+
+add
+
+>stopped_by_shield = Magic.determine_margin_with_shield(target, combatant, weapon, attack_roll, defense_roll)<br>
+>     if stopped_by_shield<br>
+>&nbsp;&nbsp;&nbsp;&nbsp; hit = stopped_by_shield[:hit]<br>
+>&nbsp;&nbsp;&nbsp;&nbsp; message = stopped_by_shield[:message]<br>
+>      end
+ 
