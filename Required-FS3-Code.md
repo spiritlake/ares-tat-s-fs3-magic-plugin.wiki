@@ -53,21 +53,21 @@ In **plugins\fs3combat\helpers\actions_helper.rb** in `def self.determine_attack
 
 Replace
 
-`def self.determine_attack_margin(combatant, target, mod = 0, called_shot = nil, mount_hit = false)`
+>def self.determine_attack_margin(combatant, target, mod = 0, called_shot = nil, mount_hit = false)
 
 with
 
-`def self.determine_attack_margin(combatant, target, mod = 0, called_shot = nil, mount_hit = false, result = nil)`
+>def self.determine_attack_margin(combatant, target, mod = 0, called_shot = nil, mount_hit = false, result = nil)
 
 AND 
 
 replace 
 
-`attack_roll = FS3Combat.roll_attack(combatant, target, mod - combatant.recoil)`
+>attack_roll = FS3Combat.roll_attack(combatant, target, mod - combatant.recoil)
 
  with
 
-`result ? attack_roll = result : attack_roll = FS3Combat.roll_attack(combatant, target, mod - combatant.recoil)`
+>result ? attack_roll = result : attack_roll = FS3Combat.roll_attack(combatant, target, mod - combatant.recoil)
 
 AND 
 
