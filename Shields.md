@@ -19,11 +19,12 @@ There is one default **shields_against** option:
 
 * All - The shield should protect against all types of damage EXCEPT those listed in `shields_against_all_exceptions`. 
 
-There are three **damage_type**options included. As configured by default: 
+There are four **damage_type**options included. As configured by default: 
 
-* Physical - The spell does general physical damage and should be affected by shields which shield against 'All'
-* Bypass - The spell does damage, but should not be affected by shields which shield against 'All'
-* None - The spell does not do damage, and should not be affected by shields which shield against 'All'
+* Physical - The spell does general physical damage and **should** be affected by shields which shield against 'All'
+* Bypass - The spell does damage, but **should not** be affected by shields which shield against 'All'
+* None - The spell does not do damage, and ****should**** be affected by shields which shield against 'All'
+* None Bypass - The spell does not do damage, but **should not** be affect by shields which shield against 'All'
 
 ### Configuration Options
 
