@@ -2,7 +2,7 @@ Magic Items can be added to the system by staff via a configuration file. They c
 
 Magic Items can give the bearer the following magical effects: 
 
-* [[Spell, attack, or defense mods|mods]]
+* [[Spell, attack, defense, or initiative mods|mods]]
 * [[Weapon and armor specials|magic gear]]
 * [[Spells]], including those outside their schools.
 
@@ -26,6 +26,7 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 | `cost`        | number                             | How many Luck Points does the item cost?                        |
 | `attack_mod`  | number                             | Mod to attack in combat.                                        |
 | `defense_mod` | number                             | Mod to defense in combat.                                       |
+| `init_mod`    | number                             | Mod to initiative in combat.                                    |
 | `spell_mod`   | number                             | Mod to spell casting in combat.                                 |
 | `spells`      | Nested list of text strings (hash) | Spells which the character can cast while the item is equipped. |
 
