@@ -10,7 +10,7 @@ I began working on this magic system in the summer of 2018. It entered Alpha in 
 
 I chose to build on FS3 because I wanted something that shared its [core principles](https://aresmush.com/fs3/fs3-3).  I wanted something that was easy to use and supported roleplay, emphasizing story while supporting risk and conflict. 
 
-Specifically, I wanted something that emphasized roleplay, letting the heavy work of spells and magic happen in the background. 
+Specifically, I wanted something that put roleplay in the spotlight, letting the heavy work of spells and magic happen in the background. 
 
 The code should do almost all of the work for you, freeing players and GMs to focus on the story. GMs should not be required to track details such as mod bonuses, spells which expire, manually changing damage, etc. Combat spells are entirely automated; if I can't automate it, I don't add it to the system. 
 
