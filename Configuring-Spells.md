@@ -36,9 +36,7 @@ Any options that are 'false', '0', or that do not apply may simply be left out o
 | **`line_of_sight:`** | true/false  | Whether the spell requires line of sight on the target. Informational   only - no code enforces this.                                                                                           |
 | **`range:`**         | text string | The range of the spell. Can be anything. Informational only - no code   enforces this.                                                                                                          |
 | **`roll:`**          | true/false  | Is this a roll-only spell, ie, one with no coded effects? These are   things that rely on GMs or poses, such as creating fire or controlling wind.                                              |
-| **`target_num:`**    | number      | Number of targets the spell can affect. If it can only affect the   caster, leave this option out.                                                                                              |
-| **`desc:`**         | text string | Spell description                                                                                                                                                                               |
-| **`effect`**        | text string | What the effect category is. Best to be consistent here - the spell   search draws from a list of all effects, so different spacing and   capitalization matters.                               |
+| **`target_num:`**    | number      | Number of targets the spell can affect. If it can only affect the   caster, leave this option out.                                                                                                                         |
 
 ## [[Healing]] and [[Restoring Magic Energy|Magic Energy]]
 
