@@ -1,0 +1,7 @@
+| Key     	| Value Type          | Description                                                                                                                                                           	|
+|------------------------------	|-------------	|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
+| shield_cron                  	| time        	| Time the cron runs to auto-stop magic shields. See the [Ares Cron Documentation](https://aresmush.com/tutorials/code/cron.html#cron-config) for help configuring crons. 	|
+| potion_cron                  	| time        	| Time the cron runs to auto-update potion-making. This should run once an hour.                                                                                          	|
+| manage_magic                 	| text string 	| Description of the manage_magic permission.                                                                                                                             	|
+| item_job_category            	| text string 	| The job category to be assigned when players buy a magic item.                                                                                                          	|
+| days_between_learning_spells 	| number      	| How many days must pass before you can learn a spell again.                                                                                                             	|
