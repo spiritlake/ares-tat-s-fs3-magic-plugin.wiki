@@ -10,7 +10,7 @@ Spell-set modifiers last a set number of [[rounds]], while GM-set modifiers last
 
 You can see all mods active on a character in combat with `combat/seemods <name>`
 
-* **Attack:** Adds or removes dice to attack rolls AND spell-casting rolls. 
+* **Attack:** Adds or removes dice to attack rolls, including spells which attack or stun. 
 * **Defense:** Adds or removes dice to defense rolls.
 * **Initiative:** Adds or removes dice to initiative rolls.
 * **Spell:** Adds or removes dice to spell-casting rolls.
