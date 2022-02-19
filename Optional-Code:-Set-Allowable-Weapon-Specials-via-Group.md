@@ -1,4 +1,4 @@
-Allows weapons to be belong to a group such as 'Melee', 'Ranged', or 'Body'. This allows you to apply weapon specials to all weapons in a group instead of applying them to individual weapons, which can become tedious and long when you have a lot of spells. 
+Allows weapons to belong to a group such as 'Melee', 'Ranged', or 'Body'. This allows you to apply weapon specials to all weapons in a group instead of applying them to individual weapons, which can become tedious and long when you have a lot of spells. 
 
 See [[FS3 Special Configuration]] for information on how to configure this.
 
