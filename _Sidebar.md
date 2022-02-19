@@ -16,7 +16,7 @@
 * [[Spell Success Mechanics]]
 * [[Magic Items]]
 * [[Potions]]
-* [[Configuration]]
+* Configuration
   * [[General Configuration]]
   * [[Configuring Spells]]
   * [[Balancing Spells]]
