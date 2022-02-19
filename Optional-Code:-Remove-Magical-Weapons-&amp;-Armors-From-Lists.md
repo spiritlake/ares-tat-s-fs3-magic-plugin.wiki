@@ -1,5 +1,8 @@
 This removes magical armors and weapons from the 'armor' and 'weapons' command in game and on the gear page on the web portal. Because many spells use a custom weapon or armor, this cuts down on spam and helps players understand which weapons and armor they can equip without casting a spell.
 
+***
+
+
 In **plugins\fs3combat\commands\gear\armor_list_cmd.rb** replace
 
 >         template = GearListTemplate.new FS3Combat.armors, t('fs3combat.armor_title')
