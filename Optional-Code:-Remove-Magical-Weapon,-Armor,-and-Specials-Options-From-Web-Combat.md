@@ -2,6 +2,9 @@ Removes magic weapons, armor, and specials from the drop-down and check-box opti
 
 You could pick and choose which you remove by only replacing the relevant sections.
 
+***
+
+
 In **plugins\fs3combat\web\get_combatant_request_handler.rb** replace
 
 >           options: {
