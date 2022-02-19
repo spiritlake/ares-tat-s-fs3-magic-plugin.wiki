@@ -1,4 +1,4 @@
-If a player accidentally does `learn <spell>` instead of `spell/learn <spell>`, they will add the spell to their Background skills. This code adds an error check which will prevent this and prompt players to use the correct command. 
+If a player accidentally does `learn <spell>` instead of `spell/learn <spell>`, they will add the spell to their Background Skills. This code adds an error check which will prevent this and prompt players to use the correct command. 
 
 
 ***
