@@ -1,55 +1,6 @@
-# Spell Lists
-Shows a list of spells and the complete spell cards for spells a character knows on their profile page.
+The magic system will work without web portal code, but you'll almost certainly want to add it in order to give your portal full functionality. You can pick and choose which of these you install without breaking anything. 
 
-## AresMush
-
-In **plugins\profile\web\character_request_handler.rb** directly before
-
->         {
->         id: char.id,
-
-insert
-
->         spells = Magic.spell_list_all_data(char.spells_learned)
-
-**AND** replace  
-
->         roles: roles
-
-with
-
->          roles: roles,
->          spells: spells,
->          major_spells: Magic.major_school_spells(char, spells),
->          minor_spells: Magic.minor_school_spells(char, spells),
->          other_spells: Magic.other_spells(char, spells),
->          major_school: char.group("Major School"),
->          minor_school: char.group("Minor School")
-
-## Web Portal
-
-In **app\templates\components\profile-custom.hbs** add:
-
->{{#if char.spells}}<br>
->\<div id="systemspells" class="tab-pane fade"><br>
->  \<CharSpells @char={{char}} /><br>
->\</div><br>
->{{/if}}
-
->{{#if char.spells}}<br>
->\<div id="systemspellcards" class="tab-pane fade"><br>
->  \<CharSpellCards @char={{char}} /><br>
->\</div><br>
->{{/if}}
-
-AND in **app\templates\components\profile-custom-tabs.hbs** add: 
-
->{{#if char.spells}}<br>
->    \<li>\<a data-toggle="tab" href="#systemspells">Spells\</a>\</li><br>
->{{/if}}
-
->{{#if char.spells}}<br>
-    \<li>\<a data-toggle="tab" href="#systemspellcards">Spells Cards\</a>\</li><br>
->{{/if}}
-
-
+1. [Web Portal Code: Profile Spell Lists & Spell Cards](https://github.com/spiritlake/ares-sl-magic-for-fs3-plugin/wiki/Web-Portal-Code:-Profile-Spell-Lists-&-Spell-Cards)
+2. [[Web Portal Code: Cast Spells in Scenes]]
+3. [[Web Portal Code: Search Spells]]
+4. [[Web Portal Code: School Pages & Spell Lists]]
