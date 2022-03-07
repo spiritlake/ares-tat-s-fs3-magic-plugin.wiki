@@ -1,6 +1,8 @@
 ## Passing Spell Rolls Properly and Checking FS3 Attacks vs Shields
 
-In **plugins\fs3combat\helpers\actions_helper.rb** in `def self.determine_attack_margin`: 
+In **plugins\fs3combat\helpers\actions_helper.rb** 
+
+### In `def self.determine_attack_margin`: 
 
 Replace
 
@@ -11,11 +13,13 @@ with
        def self.determine_attack_margin(combatant, target, mod = 0, called_shot = nil, mount_hit = false, result = nil)
 
 
-AND replace 
+***
+
+Replace 
 
        attack_roll = FS3Combat.roll_attack(combatant, target, mod - combatant.recoil)
 
- with
+with
 
        result ? attack_roll = result : attack_roll = FS3Combat.roll_attack(combatant, target, mod - combatant.recoil)
 
@@ -42,7 +46,9 @@ with
 
 ***
 
-In `def self.resolve_attack` replace
+### In `def self.resolve_attack` 
+
+Replace
 
     total_damage_mod = hit_mod + melee_damage_mod + attack_luck_mod - defense_luck_mod - armor
     target.log "Damage modifiers: attack_luck=#{attack_luck_mod} hit=#{hit_mod} melee=#{melee_damage_mod} defense_luck=#{defense_luck_mod} armor=#{armor} total=#{total_damage_mod}"
