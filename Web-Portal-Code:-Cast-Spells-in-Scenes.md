@@ -51,7 +51,7 @@ with
 
 replace 
 
-         <LiveSceneCustomScenepose @scenePose={{this.scene.draftPose}} @scene={{this.scene}} />
+          <LiveSceneCustomPlay @scene={{this.scene}} @abilities={{this.abilities}} />
 
 with 
 
