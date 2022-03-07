@@ -2,7 +2,7 @@ This removes magical armors and weapons from the 'armor' and 'weapons' command i
 
 ***
 
-###On game
+### On game
 
 In **plugins\fs3combat\commands\gear\armor_list_cmd.rb** replace
 
