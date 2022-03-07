@@ -2,6 +2,7 @@ This removes magical armors and weapons from the 'armor' and 'weapons' command i
 
 ***
 
+###On game
 
 In **plugins\fs3combat\commands\gear\armor_list_cmd.rb** replace
 
@@ -24,6 +25,8 @@ with
        template = GearListTemplate.new Magic.mundane_weapons, t('fs3combat.weapons_title')
 
 ***
+
+### Web Portal
 
 
 In **plugins\fs3combat\web\gear_list_request_handler.rb** replace 
