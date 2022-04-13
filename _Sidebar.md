@@ -19,6 +19,7 @@
 * Configuration
   * [[General Configuration]]
   * [[Configuring Spells]]
+  * [[FS3 Special Configuration]]
   * [[Balancing Spells]]
   * [[Rounds]]
 * Code
