@@ -16,9 +16,9 @@ with
 
 Replace:
 
-       if value.is_a? Integer
-          value = value + special_value
-       end
+       
+        value = value + special_value
+       
 
 with
 
