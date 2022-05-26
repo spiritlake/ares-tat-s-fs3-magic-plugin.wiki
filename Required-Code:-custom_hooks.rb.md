@@ -4,16 +4,19 @@
 
 To add `combat/potion` and `combat/spell`, you'll need to set your custom actions:
 
->def self.custom_actions<br>
->   &nbsp;&nbsp;&nbsp;&nbsp; {<br>
->    &nbsp;&nbsp;&nbsp;&nbsp;'spell' => SpellAction,<br>
->    &nbsp;&nbsp;&nbsp;&nbsp;'potion' => PotionAction<br>
->    &nbsp;&nbsp;&nbsp;&nbsp;}<br>
->end
+```
+def self.custom_actions
+    {
+      'spell' => SpellAction,
+      'potion' => PotionAction
+    }
+end
+```
 
 ## New Turn Triggers
 You'll also need to add a custom newturn hook:
-
->    def self.custom_new_turn_reset(combatant)<br>
->      &nbsp;&nbsp;&nbsp;&nbsp;Magic.spell_newturn(combatant) <br>
->    end
+```
+    def self.custom_new_turn_reset(combatant)
+      Magic.spell_newturn(combatant) 
+    end
+```
