@@ -64,7 +64,7 @@ fs3skills:
 
 # Configuration
 
-* Set your options in the SL magic [[configuration]] file. 
+* Set your options in the SL magic [[configuration|General Configuration]] file. 
 
 # Create some spells
 
