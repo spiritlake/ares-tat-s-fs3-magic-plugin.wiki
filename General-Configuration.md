@@ -5,3 +5,5 @@
 | manage_magic                 	| text string 	| Description of the manage_magic permission.                                                                                                                             	|
 | item_category            	| text string 	| The job category to be assigned when players buy a magic item.                                                                                                          	|
 | days_between_learning_spells 	| number      	| How many days must pass before you can learn a spell again.                                                                                                             	|
+
+| xp_per_level 	| number      	| How much XP does each level of spells cost? You can have as many or as few levels as you like.                                                                                       	|
