@@ -35,6 +35,9 @@ In **magic.yml**:
 | **`shields_against_all_exceptions:`** | text string | Shields which protect against 'All' damage types won't protect against damage types listed here.  |
 | **`default_damage_type:`** | text string | Spells without a specified damage type default to this. This MUST have a value. The default is 'Physical', but this can be safely changed. |
 | **`type_does_damage:`** | true/false | Controls whether a failed shield returns a 'the damage is reduced' message. Some spell/shield combinations may not have physical damage component, such a spell which can read minds, or a stun spell that you want to be affected by a shield, but not return the message. Types not listed here will default to false.   |
+|**`shield_base_defense:`** | number | The minimum number a shield should reduce damage by when an attack bypasses it. This will be subtracted from the damage roll and will affect where the attack falls on the [FS3 damage table](https://www.aresmush.com/tutorials/config/fs3combat_damage.html#damage_table). |
+|**`shield_strength_multiplier:`** | number | The number by which then shield strength should be multiplied. This number is then subtracted from the shield_base_defense when an attack bypasses it. The total will be subtracted from the damage roll and will affect where the attack falls on the [FS3 damage table](https://www.aresmush.com/tutorials/config/fs3combat_damage.html#damage_table). |
+
 
 In **spell configuration**: 
 
@@ -87,7 +90,7 @@ Shields have a chance to stop certain spells entirely by checking the caster's r
 Shields block friendly casting, but do NOT block casting on yourself or the use of a potion. 
 
 * A roll less than or equal to the shield's strength is blocked entirely.  
-* A damage-inflicting attack which is not stopped by the shield will reduce the damage by `-20 - (shield_strength*5)` (out of 100). So a shield of strength 3 will reduce the damage by -35, and a shield of strength 5 will reduce it by -45.
+* A damage-inflicting attack which is not stopped by the shield will reduce the damage by `-shield_base_defense - (shield_strength_multiplier*shield_strength)` (By default, `-20 - (shield_strength*5)`) (out of 100). So a shield of strength 3 will reduce the damage by -35, and a shield of strength 5 will reduce it by -45.
 * Shields do NOT block shrapnel hits, but they do reduce damage from shrapnel (this is because of how shrapnel works in core FS3, where you have a randomly generated amount of shrapnel that always hits if the amount of shrapnel > 0).
 
 ### Shields out of combat
